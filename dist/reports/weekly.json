@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30",
+  "generated_at": "2026-12-07",
   "hot_paradigms": [
     {
       "term": "spatial",
@@ -7,26 +7,148 @@
     },
     {
       "term": "foundation model",
-      "count": 28
+      "count": 26
     },
     {
       "term": "proteomics",
-      "count": 21
+      "count": 23
     },
     {
       "term": "single-cell",
-      "count": 18
+      "count": 21
     },
     {
       "term": "perturbation",
-      "count": 18
+      "count": 12
     },
     {
-      "term": "longitudinal",
-      "count": 16
+      "term": "multimodal",
+      "count": 12
     }
   ],
   "transfer": [
+    {
+      "id": 2249,
+      "source": "biorxiv",
+      "title": "ImmunoCAR Atlas: a pan-immune single-cell resource for dissecting CAR-T therapy response across patient cohorts",
+      "title_key": "immunocaratlasapanimmunesinglecellresourcefordissectingcarttherapyresponseacrosspatientcohorts",
+      "abstract": "Chimeric antigen receptor (CAR) T-cell therapy has transformed treatment for relapsed/refractory hematologic malignancies, yet 40-60% of patients relapse within one to two years, and the immune correlates separating durable responders from non-responders remain poorly defined. Single-cell transcriptomics has been widely applied to CAR-T cohorts, but the resulting data remain fragmented across small, underpowered studies with inconsistent metadata, tissue sources, sampling timepoints, and annotation schemes, and existing immune atlases each address only part of this problem. Here we present ImmunoCAR Atlas (https://car-t-atlas.igib.res.in/), a harmonized, patient-stratified single-cell resource comprising 5.7 million cells from 1,085 samples and 584 clinically annotated patients, spanning three cancer indications and four FDA-approved CAR-T products, integrated into 16 scVI-corrected reference atlases with patient-level responder/non-responder annotation. Unlike prior resources, ImmunoCAR Atlas preserves the full pan-immune tumor microenvironment, links longitudinal pre- and post-infusion samples to standardized clinical outcomes, and provides an interactive interface with dedicated analytical modules for exploring patient and cellular composition, cell-population shifts, differential gene expression, and cell-cell communication between responders and non-responders. The atlas features four purpose-built tools: metaCIDER (Meta-analysis of Cross-study Immune Differentially Expressed Response genes), which identifies genes consistently associated with response or resistance across datasets; CellMARK (Cross-Atlas Cell Marker Discovery), which nominates reproducible cell-type markers distinguishing response groups; CAR-T RSS (CAR-T Response Signature Score), which validates metaCIDER-nominated or user-supplied gene signatures; and a Gene Search module, which allows users to query genes of interest and explore their associations with responder and non-responder groups across datasets. To our knowledge, ImmunoCAR Atlas is the first harmonized single-cell CAR-T resource to integrate clinical annotations, response-centric analytical modules, and downloadable reference atlases in a single platform facilitating mechanistic studies and the discovery of robust, reproducible biomarkers of CAR-T response and resistance across the treatment continuum.",
+      "journal": "biorxiv",
+      "published_date": "2026-11-28",
+      "doi": "10.64898/2026.11.23.768526",
+      "pmid": null,
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768526",
+      "publication_status": "preprint",
+      "authors_json": "[\"Jain, K.\", \"Sharma, T. N.\", \"Ansari, A.\", \"Rathore, D. S.\", \"Jit, S.\", \"Dev, R. R.\", \"Bhalla, S.\"]",
+      "raw_json": "{\"category\": \"cancer biology\", \"published_doi\": \"NA\"}",
+      "first_seen_at": "2026-12-01T10:57:19+00:00",
+      "last_seen_at": "2026-12-01T10:57:19+00:00",
+      "article_id": 2249,
+      "track": "B",
+      "summary_json": "[\"这项研究聚焦“ImmunoCAR Atlas: a pan-immune single-cell resource for dissecting CAR-T therapy response across patient cohorts”，核心对象来自 biorxiv。\", \"作者主要使用了单细胞分析、纵向轨迹、细胞间通讯推断来回答研究问题。 摘要证据：Chimeric antigen receptor (CAR) T-cell therapy has transformed treatment for relapsed/refractory hematologic malignancies, yet 40-60% of patients rela\", \"对肌骨研究者而言，价值不只在结论本身，更在于其研究设计、数据组合或分析范式能否被迁移。 摘要补充：Single-cell transcriptomics has been widely applied to CAR-T cohorts, but the resulting data remain fragmented across sm\"]",
+      "new_paradigm": "可迁移的新范式是：单细胞分析、纵向轨迹、细胞间通讯推断、图谱/资源。重点应验证它是否改变了问题定义、测量尺度或因果识别能力。",
+      "why_now": "高通量分子测量与组织分辨率提高；大样本纵向队列和可复用数据资源出现。",
+      "musculoskeletal_link": "可把同一范式迁移到骨重塑、肌少症、骨折风险及骨—肌跨器官网络，并用DXA/CT或组织组学做外部验证。",
+      "secondary_queries_json": "[\"(\\\"single-cell\\\" OR \\\"longitudinal\\\" OR \\\"cell-cell communication\\\") AND (bone)\", \"(\\\"single-cell\\\" OR \\\"longitudinal\\\" OR \\\"cell-cell communication\\\") AND (osteoporosis)\", \"(\\\"single-cell\\\" OR \\\"longitudinal\\\" OR \\\"cell-cell communication\\\") AND (muscle)\", \"(\\\"single-cell\\\" OR \\\"longitudinal\\\" OR \\\"cell-cell communication\\\") AND (sarcopenia)\", \"(\\\"single-cell\\\" OR \\\"longitudinal\\\" OR \\\"cell-cell communication\\\") AND (fracture)\"]",
+      "competition_json": "[{\"title\": \"CRISPR-mediated Sirt1 loss disrupts EGP chondrocyte organization by impairing cell motility and resistance to oxidative stress.\", \"journal\": \"Frontiers in endocrinology\", \"date\": \"2026\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/43115684/\", \"pmid\": \"43115684\"}, {\"title\": \"The skull marrow-meninges-brain interface in Alzheimer's disease with a focus on amyloid-associated immune remodeling.\", \"journal\": \"Frontiers in aging neuroscience\", \"date\": \"2026\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/43115566/\", \"pmid\": \"43115566\"}, {\"title\": \"A method for simultaneous analysis of miRNA and protein at single-cell level using flow cytometry.\", \"journal\": \"Frontiers in allergy\", \"date\": \"2026\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/43115282/\", \"pmid\": \"43115282\"}, {\"title\": \"Clinical facial weakness and multimodal electrophysiology in amyotrophic lateral sclerosis: motor unit number index, nerve conduction, and blink reflex.\", \"journal\": \"Frontiers in neurology\", \"date\": \"2026\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/43115104/\", \"pmid\": \"43115104\"}, {\"title\": \"Longitudinal Changes in Physical Function and Body Composition in Individuals with Chronic Stroke: An Ambispective Cohort Study.\", \"journal\": \"Journal of musculoskeletal & neuronal interactions\", \"date\": \"2026-12-01\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/43114985/\", \"pmid\": \"43114985\"}]",
+      "unresolved_json": "[\"核心信号在独立人群、不同年龄与性别中是否稳定？\", \"观察到的关联能否通过纵向、扰动或遗传工具支持因果解释？\", \"该方法相对现有临床指标是否带来可量化的增益？\"]",
+      "transfer_questions_json": "[\"能否用同一分析框架建立骨—肌联合衰老轨迹，并预测骨折或功能下降？\", \"能否在DXA/CT、临床表型与组织组学之间建立可解释的多模态模型？\", \"哪些细胞、分泌因子或器官网络节点可作为可验证干预靶点？\"]",
+      "data_needs_json": "[\"human tissue\", \"animal experiment\", \"omics\"]",
+      "novelty_status": "Adjacent studies exist",
+      "score_total": 84,
+      "score_components_json": "{\"paradigm_novelty\": 100, \"musculoskeletal_gap\": 92, \"clinical_significance\": 85, \"data_feasibility\": 64, \"mechanistic_depth\": 56, \"competition_urgency\": 100}",
+      "score_reasons_json": "{\"paradigm_novelty\": \"识别到 4 个范式信号：single-cell, longitudinal, atlas, resource。\", \"musculoskeletal_gap\": \"骨/肌直接命中较少，迁移空间较大。\", \"clinical_significance\": \"临床相关线索 5 个。\", \"data_feasibility\": \"可获得数据/技术线索 2 个。\", \"mechanistic_depth\": \"机制或因果线索 2 个。\", \"competition_urgency\": \"当前二次检索返回 5 条潜在竞争记录。\"}",
+      "generated_at": "2026-12-01T10:57:19+00:00",
+      "authors": [
+        "Jain, K.",
+        "Sharma, T. N.",
+        "Ansari, A.",
+        "Rathore, D. S.",
+        "Jit, S.",
+        "Dev, R. R.",
+        "Bhalla, S."
+      ],
+      "summary_zh": [
+        "这项研究聚焦“ImmunoCAR Atlas: a pan-immune single-cell resource for dissecting CAR-T therapy response across patient cohorts”，核心对象来自 biorxiv。",
+        "作者主要使用了单细胞分析、纵向轨迹、细胞间通讯推断来回答研究问题。 摘要证据：Chimeric antigen receptor (CAR) T-cell therapy has transformed treatment for relapsed/refractory hematologic malignancies, yet 40-60% of patients rela",
+        "对肌骨研究者而言，价值不只在结论本身，更在于其研究设计、数据组合或分析范式能否被迁移。 摘要补充：Single-cell transcriptomics has been widely applied to CAR-T cohorts, but the resulting data remain fragmented across sm"
+      ],
+      "secondary_queries": [
+        "(\"single-cell\" OR \"longitudinal\" OR \"cell-cell communication\") AND (bone)",
+        "(\"single-cell\" OR \"longitudinal\" OR \"cell-cell communication\") AND (osteoporosis)",
+        "(\"single-cell\" OR \"longitudinal\" OR \"cell-cell communication\") AND (muscle)",
+        "(\"single-cell\" OR \"longitudinal\" OR \"cell-cell communication\") AND (sarcopenia)",
+        "(\"single-cell\" OR \"longitudinal\" OR \"cell-cell communication\") AND (fracture)"
+      ],
+      "competition": [
+        {
+          "title": "CRISPR-mediated Sirt1 loss disrupts EGP chondrocyte organization by impairing cell motility and resistance to oxidative stress.",
+          "journal": "Frontiers in endocrinology",
+          "date": "2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43115684/",
+          "pmid": "43115684"
+        },
+        {
+          "title": "The skull marrow-meninges-brain interface in Alzheimer's disease with a focus on amyloid-associated immune remodeling.",
+          "journal": "Frontiers in aging neuroscience",
+          "date": "2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43115566/",
+          "pmid": "43115566"
+        },
+        {
+          "title": "A method for simultaneous analysis of miRNA and protein at single-cell level using flow cytometry.",
+          "journal": "Frontiers in allergy",
+          "date": "2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43115282/",
+          "pmid": "43115282"
+        },
+        {
+          "title": "Clinical facial weakness and multimodal electrophysiology in amyotrophic lateral sclerosis: motor unit number index, nerve conduction, and blink reflex.",
+          "journal": "Frontiers in neurology",
+          "date": "2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43115104/",
+          "pmid": "43115104"
+        },
+        {
+          "title": "Longitudinal Changes in Physical Function and Body Composition in Individuals with Chronic Stroke: An Ambispective Cohort Study.",
+          "journal": "Journal of musculoskeletal & neuronal interactions",
+          "date": "2026-12-01",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43114985/",
+          "pmid": "43114985"
+        }
+      ],
+      "unresolved_questions": [
+        "核心信号在独立人群、不同年龄与性别中是否稳定？",
+        "观察到的关联能否通过纵向、扰动或遗传工具支持因果解释？",
+        "该方法相对现有临床指标是否带来可量化的增益？"
+      ],
+      "transfer_questions": [
+        "能否用同一分析框架建立骨—肌联合衰老轨迹，并预测骨折或功能下降？",
+        "能否在DXA/CT、临床表型与组织组学之间建立可解释的多模态模型？",
+        "哪些细胞、分泌因子或器官网络节点可作为可验证干预靶点？"
+      ],
+      "data_needs": [
+        "human tissue",
+        "animal experiment",
+        "omics"
+      ],
+      "score_components": {
+        "paradigm_novelty": 100,
+        "musculoskeletal_gap": 92,
+        "clinical_significance": 85,
+        "data_feasibility": 64,
+        "mechanistic_depth": 56,
+        "competition_urgency": 100
+      },
+      "score_reasons": {
+        "paradigm_novelty": "识别到 4 个范式信号：single-cell, longitudinal, atlas, resource。",
+        "musculoskeletal_gap": "骨/肌直接命中较少，迁移空间较大。",
+        "clinical_significance": "临床相关线索 5 个。",
+        "data_feasibility": "可获得数据/技术线索 2 个。",
+        "mechanistic_depth": "机制或因果线索 2 个。",
+        "competition_urgency": "当前二次检索返回 5 条潜在竞争记录。"
+      }
+    },
     {
       "id": 1994,
       "source": "medrxiv",
@@ -144,6 +266,124 @@
         "clinical_significance": "临床相关线索 8 个。",
         "data_feasibility": "可获得数据/技术线索 2 个。",
         "mechanistic_depth": "机制或因果线索 2 个。",
+        "competition_urgency": "当前二次检索返回 5 条潜在竞争记录。"
+      }
+    },
+    {
+      "id": 2379,
+      "source": "biorxiv",
+      "title": "IL-32 is a stress-responsive node locked in a noncanonical NF-κB inflammatory loop during MASLD to HCC transition",
+      "title_key": "il32isastressresponsivenodelockedinanoncanonicalnfbinflammatoryloopduringmasldtohcctransition",
+      "abstract": "Background: Interleukin-32 (IL-32) presents a long-standing paradox in liver disease, with markedly elevated expression in hepatocellular carcinoma (HCC), but a protective role against hepatic steatosis. The absence of a canonical receptor or defined secretory pathway has obscured its biological function. This study aimed to resolve this paradox by delineating the regulatory mechanisms that govern IL-32 activity during hepatocarcinogenesis. Methods: We analyzed two in-house prospective cohorts, including a MASLD cohort and a MASLD-associated HCC cohort, integrating matched transcriptomic and metabolomic data. Targeted lipidomics and multi-omics analyses were combined with single-cell and spatial transcriptomics. Key findings were validated using functional assays and gene perturbation models. Results: We identified a disease stage-specific transcriptional switch in which noncanonical NF-{kappa}B signaling (NFKB2/RELB) replaces canonical NF-{kappa}B as the primary activator of IL-32, forming an auto-amplifying inflammatory loop. This switch is enabled by FOXO1, which acts as a pioneer factor to maintain chromatin accessibility at IL32 and NFKB loci. Functionally, IL-32 is coupled to lipid metabolism through DGAT2; however, this axis becomes uncoupled in HCC, where DGAT2 loss rewires NF-{kappa}B/ERK signaling without recapitulating global metabolic remodeling, thereby sensitizing cells to inflammatory activation. Conclusions: This study resolves the functional paradox of IL-32 by revealing a multi-layered regulatory network that reprograms its activity during liver disease progression, defining IL-32 as a context-dependent integrator of metabolic and inflammatory signaling, whose regulatory network is rewired during hepatocarcinogenesis to promote a sustained pro-inflammatory state.",
+      "journal": "biorxiv",
+      "published_date": "2026-12-03",
+      "doi": "10.64898/2026.07.21.739717",
+      "pmid": null,
+      "url": "https://www.biorxiv.org/content/10.64898/2026.07.21.739717",
+      "publication_status": "preprint",
+      "authors_json": "[\"Zhao, L. N.\", \"Kaldis, P.\", \"Andersen, J.\"]",
+      "raw_json": "{\"category\": \"cancer biology\", \"published_doi\": \"NA\"}",
+      "first_seen_at": "2026-12-06T03:17:07+00:00",
+      "last_seen_at": "2026-12-06T03:17:07+00:00",
+      "article_id": 2379,
+      "track": "B",
+      "summary_json": "[\"这项研究聚焦“IL-32 is a stress-responsive node locked in a noncanonical NF-κB inflammatory loop during MASLD to HCC transition”，核心对象来自 biorxiv。\", \"作者主要使用了空间转录组、单细胞分析、扰动实验来回答研究问题。 摘要证据：Background: Interleukin-32 (IL-32) presents a long-standing paradox in liver disease, with markedly elevated expression in hepatocellular carcinoma (H\", \"对肌骨研究者而言，价值不只在结论本身，更在于其研究设计、数据组合或分析范式能否被迁移。 摘要补充：The absence of a canonical receptor or defined secretory pathway has obscured its biological function.\"]",
+      "new_paradigm": "可迁移的新范式是：空间转录组、单细胞分析、扰动实验。重点应验证它是否改变了问题定义、测量尺度或因果识别能力。",
+      "why_now": "高通量分子测量与组织分辨率提高；大样本纵向队列和可复用数据资源出现。",
+      "musculoskeletal_link": "可把同一范式迁移到骨重塑、肌少症、骨折风险及骨—肌跨器官网络，并用DXA/CT或组织组学做外部验证。",
+      "secondary_queries_json": "[\"(\\\"spatial transcriptomics\\\" OR \\\"single-cell\\\" OR \\\"perturbation\\\") AND (bone)\", \"(\\\"spatial transcriptomics\\\" OR \\\"single-cell\\\" OR \\\"perturbation\\\") AND (osteoporosis)\", \"(\\\"spatial transcriptomics\\\" OR \\\"single-cell\\\" OR \\\"perturbation\\\") AND (muscle)\", \"(\\\"spatial transcriptomics\\\" OR \\\"single-cell\\\" OR \\\"perturbation\\\") AND (sarcopenia)\", \"(\\\"spatial transcriptomics\\\" OR \\\"single-cell\\\" OR \\\"perturbation\\\") AND (fracture)\"]",
+      "competition_json": "[{\"title\": \"Spatial transcriptomics reveals early and progressive molecular changes in late-onset Pompe disease muscle.\", \"journal\": \"Acta neuropathologica communications\", \"date\": \"2026-09-16\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/43140144/\", \"pmid\": \"43140144\"}, {\"title\": \"Context-Dependent Roles of Selected PTPN Phosphatases in Cardiovascular Disease.\", \"journal\": \"Pharmacological research\", \"date\": \"2026-12-04\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/43139301/\", \"pmid\": \"43139301\"}, {\"title\": \"Pyroptosis in Skeletal Muscle Disorders: Molecular Mechanisms and Therapeutic Prospects - From Inflammatory Imbalance to Precision Regulation.\", \"journal\": \"Pharmacological research\", \"date\": \"2026-12-04\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/43139300/\", \"pmid\": \"43139300\"}, {\"title\": \"HSPD1-mediated mitochondrial oxidative phosphorylation and redox reprogramming support metastatic progression in lung adenocarcinoma.\", \"journal\": \"Free radical biology & medicine\", \"date\": \"2026-12-04\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/43139110/\", \"pmid\": \"43139110\"}, {\"title\": \"Neuromechanical deficits during single‑limb support under perturbed descent conditions in inclusion body myositis, older adults, and young adults.\", \"journal\": \"PloS one\", \"date\": \"2026\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/43138219/\", \"pmid\": \"43138219\"}]",
+      "unresolved_json": "[\"核心信号在独立人群、不同年龄与性别中是否稳定？\", \"观察到的关联能否通过纵向、扰动或遗传工具支持因果解释？\", \"该方法相对现有临床指标是否带来可量化的增益？\"]",
+      "transfer_questions_json": "[\"能否用同一分析框架建立骨—肌联合衰老轨迹，并预测骨折或功能下降？\", \"能否在DXA/CT、临床表型与组织组学之间建立可解释的多模态模型？\", \"哪些细胞、分泌因子或器官网络节点可作为可验证干预靶点？\"]",
+      "data_needs_json": "[\"human tissue\", \"animal experiment\", \"omics\"]",
+      "novelty_status": "Directly studied",
+      "score_total": 80,
+      "score_components_json": "{\"paradigm_novelty\": 89, \"musculoskeletal_gap\": 92, \"clinical_significance\": 45, \"data_feasibility\": 64, \"mechanistic_depth\": 92, \"competition_urgency\": 100}",
+      "score_reasons_json": "{\"paradigm_novelty\": \"识别到 3 个范式信号：single-cell, spatial, perturbation。\", \"musculoskeletal_gap\": \"骨/肌直接命中较少，迁移空间较大。\", \"clinical_significance\": \"临床相关线索 1 个。\", \"data_feasibility\": \"可获得数据/技术线索 2 个。\", \"mechanistic_depth\": \"机制或因果线索 5 个。\", \"competition_urgency\": \"当前二次检索返回 5 条潜在竞争记录。\"}",
+      "generated_at": "2026-12-06T03:17:07+00:00",
+      "authors": [
+        "Zhao, L. N.",
+        "Kaldis, P.",
+        "Andersen, J."
+      ],
+      "summary_zh": [
+        "这项研究聚焦“IL-32 is a stress-responsive node locked in a noncanonical NF-κB inflammatory loop during MASLD to HCC transition”，核心对象来自 biorxiv。",
+        "作者主要使用了空间转录组、单细胞分析、扰动实验来回答研究问题。 摘要证据：Background: Interleukin-32 (IL-32) presents a long-standing paradox in liver disease, with markedly elevated expression in hepatocellular carcinoma (H",
+        "对肌骨研究者而言，价值不只在结论本身，更在于其研究设计、数据组合或分析范式能否被迁移。 摘要补充：The absence of a canonical receptor or defined secretory pathway has obscured its biological function."
+      ],
+      "secondary_queries": [
+        "(\"spatial transcriptomics\" OR \"single-cell\" OR \"perturbation\") AND (bone)",
+        "(\"spatial transcriptomics\" OR \"single-cell\" OR \"perturbation\") AND (osteoporosis)",
+        "(\"spatial transcriptomics\" OR \"single-cell\" OR \"perturbation\") AND (muscle)",
+        "(\"spatial transcriptomics\" OR \"single-cell\" OR \"perturbation\") AND (sarcopenia)",
+        "(\"spatial transcriptomics\" OR \"single-cell\" OR \"perturbation\") AND (fracture)"
+      ],
+      "competition": [
+        {
+          "title": "Spatial transcriptomics reveals early and progressive molecular changes in late-onset Pompe disease muscle.",
+          "journal": "Acta neuropathologica communications",
+          "date": "2026-09-16",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43140144/",
+          "pmid": "43140144"
+        },
+        {
+          "title": "Context-Dependent Roles of Selected PTPN Phosphatases in Cardiovascular Disease.",
+          "journal": "Pharmacological research",
+          "date": "2026-12-04",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43139301/",
+          "pmid": "43139301"
+        },
+        {
+          "title": "Pyroptosis in Skeletal Muscle Disorders: Molecular Mechanisms and Therapeutic Prospects - From Inflammatory Imbalance to Precision Regulation.",
+          "journal": "Pharmacological research",
+          "date": "2026-12-04",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43139300/",
+          "pmid": "43139300"
+        },
+        {
+          "title": "HSPD1-mediated mitochondrial oxidative phosphorylation and redox reprogramming support metastatic progression in lung adenocarcinoma.",
+          "journal": "Free radical biology & medicine",
+          "date": "2026-12-04",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43139110/",
+          "pmid": "43139110"
+        },
+        {
+          "title": "Neuromechanical deficits during single‑limb support under perturbed descent conditions in inclusion body myositis, older adults, and young adults.",
+          "journal": "PloS one",
+          "date": "2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43138219/",
+          "pmid": "43138219"
+        }
+      ],
+      "unresolved_questions": [
+        "核心信号在独立人群、不同年龄与性别中是否稳定？",
+        "观察到的关联能否通过纵向、扰动或遗传工具支持因果解释？",
+        "该方法相对现有临床指标是否带来可量化的增益？"
+      ],
+      "transfer_questions": [
+        "能否用同一分析框架建立骨—肌联合衰老轨迹，并预测骨折或功能下降？",
+        "能否在DXA/CT、临床表型与组织组学之间建立可解释的多模态模型？",
+        "哪些细胞、分泌因子或器官网络节点可作为可验证干预靶点？"
+      ],
+      "data_needs": [
+        "human tissue",
+        "animal experiment",
+        "omics"
+      ],
+      "score_components": {
+        "paradigm_novelty": 89,
+        "musculoskeletal_gap": 92,
+        "clinical_significance": 45,
+        "data_feasibility": 64,
+        "mechanistic_depth": 92,
+        "competition_urgency": 100
+      },
+      "score_reasons": {
+        "paradigm_novelty": "识别到 3 个范式信号：single-cell, spatial, perturbation。",
+        "musculoskeletal_gap": "骨/肌直接命中较少，迁移空间较大。",
+        "clinical_significance": "临床相关线索 1 个。",
+        "data_feasibility": "可获得数据/技术线索 2 个。",
+        "mechanistic_depth": "机制或因果线索 5 个。",
         "competition_urgency": "当前二次检索返回 5 条潜在竞争记录。"
       }
     },
@@ -416,252 +656,6 @@
         "clinical_significance": "临床相关线索 5 个。",
         "data_feasibility": "可获得数据/技术线索 2 个。",
         "mechanistic_depth": "机制或因果线索 1 个。",
-        "competition_urgency": "当前二次检索返回 5 条潜在竞争记录。"
-      }
-    },
-    {
-      "id": 1529,
-      "source": "medrxiv",
-      "title": "Functional Heritability Partitioning, Multi-Tissue Transcriptomic Colocalization, and Pharmacogenomic Target Deconvolution Across 127 Alzheimer's Disease Susceptibility Loci",
-      "title_key": "functionalheritabilitypartitioningmultitissuetranscriptomiccolocalizationandpharmacogenomictargetdeconvolutionacross127alzheimersdiseasesusceptibilityloci",
-      "abstract": "Background: The landmark genome-wide association meta-analysis of Alzheimer's disease (AD) and AD-by-proxy across N = 2,815,127 individuals (Uffelmann et al., Nature, 2026) expanded the known susceptibility landscape to 127 independent genomic risk loci (160 association signals) and established an autosomal common-variant SNP heritability of h2_SNP = 16.0% on the liability scale. Translating these 127 static statistical signals into pathway-stratified clinical trials requires resolving three quantitative gaps: how the non-APOE polygenic architecture partitions across distinct cellular programs, which effector genes operate via cortical parenchymal versus peripheral myeloid gene expression, and which targets possess nanomolar human bioactivity suitable for genetically stratified trials. Methods: Operating entirely on individual-genotype-free summary statistics structured along a previously established tridimensional diagnostic framework (Axis 1: Etiology and Genetic Architecture; Axis 2: Molecular Pathophysiology and Biomarker Programs; Axis 3: Neuroanatomical-Cognitive Topography; Menendez-Gonzalez, Alzheimers Dement, 2025), we ingested the complete NHGRI-EBI GWAS Catalog build GCST90695466 (8,159,496 autosomal and 160,704 X-chromosome variants). First, we performed functional heritability partitioning via stratified excess chi-square inflation and additive genetic variance (sum 2pq*beta^2) across +/-50 kb cis-regulatory windows of 50 fine-mapped effector genes organized into five mechanistic Axis 2 programs (MICROGLIAL_IMMUNE, PROTEOPATHY_AUTOPHAGY, ENDOCYTIC_VESICULAR, SYNAPTIC_CALCIUM, and MITOCHONDRIAL_OXIDATIVE). Second, we conducted Summary-data-based Mendelian Randomization (SMR) and Approximate Bayes Factor colocalization (PP.H4) across 54 human tissues in GTEx v10 (4,415 matched cis-eQTLs) alongside Open Targets v4 SuSiE fine-mapped credible sets spanning ROS/MAP dorsolateral prefrontal cortex (DLPFC), BrainSeq, primary human monocytes, and UK Biobank Pharma Proteomics Project (UKB-PPP) plasma pQTLs. Third, we queried EMBL-EBI ChEMBL v34 across 2,785 human bioactivity assays (IC50, Ki, Kd, EC50) and Open Targets tractability matrices to construct an empirical pharmacogenomic target atlas. Results: Across 8,159,496 autosomal variants, the genome-wide mean test statistic was chi2_GW = 1.5099. Outside the APOE/TOMM40 super-locus (max chi2 = 3,267.15; 2pq*beta^2 = 0.0882, accounting for 74.82% of top-locus additive variance), 89,589 cis-regulatory SNPs across 48 non-APOE effector genes exhibited a 12.88-fold heritability enrichment over the autosomal background. Normalized across the 16.0% polygenic liability scale, non-APOE functional heritability concentrated in MICROGLIAL_IMMUNE (39.22% share; h2_SNP = 6.28%; 13.02x enrichment; mean chi2 = 7.64) and PROTEOPATHY_AUTOPHAGY (36.34% share; h2_SNP = 5.81%; 14.98x enrichment; mean chi2 = 8.64), followed by ENDOCYTIC_VESICULAR (16.71% share; h2_SNP = 2.67%; 12.69x enrichment; mean chi2 = 7.47), SYNAPTIC_CALCIUM (5.40% share; h2_SNP = 0.86%; 10.05x enrichment; mean chi2 = 6.13), and MITOCHONDRIAL_OXIDATIVE (2.33% share; h2_SNP = 0.37%; 5.24x enrichment; mean chi2 = 3.67). Multi-tissue SMR and colocalization resolved a striking divergence between Axis 3 cortical parenchyma and myeloid compartments: QPCT (rs2300880; Z_SMR = -4.62, p_SMR = 3.93e-6, PP.H4_cis = 0.919, PP.H4_local = 0.994 in Brain_Cortex; PP.H4_local = 0.979 in Brain_Frontal_Cortex_BA9) and AXL (rs12979764; p_SMR = 2.13e-4, PP.H4_cis = 0.902, PP.H4_local = 0.924 in Brain_Cortex) colocalized directly within human cerebral cortex and ROS/MAP DLPFC. Conversely, canonical myeloid and endocytic drivers (BIN1, CD33, TREM2, INPP5D, SYK) exhibited near-zero bulk cortical eQTL colocalization (PP.H4_cis <= 0.025 in Brain_Cortex) despite high SuSiE Locus-to-Gene scores (L2G = 0.875-0.968) and robust colocalization in primary monocytes and spleen (INPP5D PP.H4_local = 0.992; BIN1 PP.H4_local = 0.999). ChEMBL v34 bioactivity profiling confirmed low-nanomolar human target potency for clinical-stage compounds across all five programs, including isradipine (2.0 nM) and nilvadipine (19.0 nM) for CACNA1S, omaveloxolone (2.2 nM) for KEAP1, fostamatinib/R406 (41.0 nM) for SYK, and varoglutamstat/PQ912 (61.0 nM) for QPCT. Conclusion: Over three-quarters (75.56%) of the non-APOE common-variant heritability of Alzheimer's disease resides within microglial immune surveillance and proteopathic clearance networks. If prospectively validated in genotype-stratified clinical cohorts, these empirical summary-statistics findings suggest that therapeutic efficacy in sporadic AD may depend on matching pathway-selective drugs to a patient's individual Functional Pathway Burden Score rather than administering uniform monotherapies to genetically unstratified populations.",
-      "journal": "medrxiv",
-      "published_date": "2026-11-04",
-      "doi": "10.64898/2026.11.04.26366951",
-      "pmid": null,
-      "url": "https://www.medrxiv.org/content/10.64898/2026.11.04.26366951",
-      "publication_status": "preprint",
-      "authors_json": "[\"Menendez-Gonzalez, M.\"]",
-      "raw_json": "{\"category\": \"neurology\", \"published_doi\": \"NA\"}",
-      "first_seen_at": "2026-11-07T01:57:42+00:00",
-      "last_seen_at": "2026-11-07T01:57:42+00:00",
-      "article_id": 1529,
-      "track": "B",
-      "summary_json": "[\"这项研究聚焦“Functional Heritability Partitioning, Multi-Tissue Transcriptomic Colocalization, and Pharmacogenomic Target Deconvolution Across 127 Alzheimer's Disease Susceptibility Loci”，核心对象来自 medrxiv。\", \"作者主要使用了蛋白质组学、图谱/资源来回答研究问题。 摘要证据：Background: The landmark genome-wide association meta-analysis of Alzheimer's disease (AD) and AD-by-proxy across N = 2,815,127 individuals (Uffelmann\", \"对肌骨研究者而言，价值不只在结论本身，更在于其研究设计、数据组合或分析范式能否被迁移。 摘要补充：Translating these 127 static statistical signals into pathway-stratified clinical trials requires resolving three quanti\"]",
-      "new_paradigm": "可迁移的新范式是：蛋白质组学、图谱/资源。重点应验证它是否改变了问题定义、测量尺度或因果识别能力。",
-      "why_now": "高通量分子测量与组织分辨率提高；大样本纵向队列和可复用数据资源出现。",
-      "musculoskeletal_link": "可把同一范式迁移到骨重塑、肌少症、骨折风险及骨—肌跨器官网络，并用DXA/CT或组织组学做外部验证。",
-      "secondary_queries_json": "[\"(\\\"proteomics\\\" OR \\\"atlas\\\") AND (bone)\", \"(\\\"proteomics\\\" OR \\\"atlas\\\") AND (osteoporosis)\", \"(\\\"proteomics\\\" OR \\\"atlas\\\") AND (muscle)\", \"(\\\"proteomics\\\" OR \\\"atlas\\\") AND (sarcopenia)\", \"(\\\"proteomics\\\" OR \\\"atlas\\\") AND (fracture)\"]",
-      "competition_json": "[{\"title\": \"Brain Region-Specific Peptide and Proteomic Signatures Inform Alzheimer's Disease Biomarker Panels.\", \"journal\": \"Journal of proteome research\", \"date\": \"2026-11-06\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/42992893/\", \"pmid\": \"42992893\"}, {\"title\": \"Transcriptomics-Coupled Proteomics Identifies CD36 as a Potential Radiation-Responsive Biomarker in Macrophages.\", \"journal\": \"Journal of proteome research\", \"date\": \"2026-11-06\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/42992867/\", \"pmid\": \"42992867\"}, {\"title\": \"Motor Neurons in the Prothoracic Ganglion of the Praying Mantis, Tenodera sinensis.\", \"journal\": \"The Journal of comparative neurology\", \"date\": \"2026-11\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/42992466/\", \"pmid\": \"42992466\"}, {\"title\": \"Integrated transcriptomic and proteomic analyses of the mechanisms of Citrobacter freundii-induced ''water bubble disease'' in Macrobrachium rosenbergii.\", \"journal\": \"Frontiers in immunology\", \"date\": \"2026\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/42991287/\", \"pmid\": \"42991287\"}, {\"title\": \"Hypoxia-stimulated breast cancer-associated fibroblasts activation regulates glucose metabolism and facilitates progression of breast cancer.\", \"journal\": \"Translational breast cancer research : a journal focusing on translational research in breast cancer\", \"date\": \"2026\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/42991021/\", \"pmid\": \"42991021\"}]",
-      "unresolved_json": "[\"核心信号在独立人群、不同年龄与性别中是否稳定？\", \"观察到的关联能否通过纵向、扰动或遗传工具支持因果解释？\", \"该方法相对现有临床指标是否带来可量化的增益？\"]",
-      "transfer_questions_json": "[\"能否用同一分析框架建立骨—肌联合衰老轨迹，并预测骨折或功能下降？\", \"能否在DXA/CT、临床表型与组织组学之间建立可解释的多模态模型？\", \"哪些细胞、分泌因子或器官网络节点可作为可验证干预靶点？\"]",
-      "data_needs_json": "[\"UK Biobank\", \"human tissue\", \"animal experiment\", \"omics\"]",
-      "novelty_status": "Adjacent studies exist",
-      "score_total": 79,
-      "score_components_json": "{\"paradigm_novelty\": 63, \"musculoskeletal_gap\": 92, \"clinical_significance\": 85, \"data_feasibility\": 97, \"mechanistic_depth\": 44, \"competition_urgency\": 100}",
-      "score_reasons_json": "{\"paradigm_novelty\": \"识别到 1 个范式信号：atlas。\", \"musculoskeletal_gap\": \"骨/肌直接命中较少，迁移空间较大。\", \"clinical_significance\": \"临床相关线索 5 个。\", \"data_feasibility\": \"可获得数据/技术线索 5 个。\", \"mechanistic_depth\": \"机制或因果线索 1 个。\", \"competition_urgency\": \"当前二次检索返回 5 条潜在竞争记录。\"}",
-      "generated_at": "2026-11-07T01:57:43+00:00",
-      "authors": [
-        "Menendez-Gonzalez, M."
-      ],
-      "summary_zh": [
-        "这项研究聚焦“Functional Heritability Partitioning, Multi-Tissue Transcriptomic Colocalization, and Pharmacogenomic Target Deconvolution Across 127 Alzheimer's Disease Susceptibility Loci”，核心对象来自 medrxiv。",
-        "作者主要使用了蛋白质组学、图谱/资源来回答研究问题。 摘要证据：Background: The landmark genome-wide association meta-analysis of Alzheimer's disease (AD) and AD-by-proxy across N = 2,815,127 individuals (Uffelmann",
-        "对肌骨研究者而言，价值不只在结论本身，更在于其研究设计、数据组合或分析范式能否被迁移。 摘要补充：Translating these 127 static statistical signals into pathway-stratified clinical trials requires resolving three quanti"
-      ],
-      "secondary_queries": [
-        "(\"proteomics\" OR \"atlas\") AND (bone)",
-        "(\"proteomics\" OR \"atlas\") AND (osteoporosis)",
-        "(\"proteomics\" OR \"atlas\") AND (muscle)",
-        "(\"proteomics\" OR \"atlas\") AND (sarcopenia)",
-        "(\"proteomics\" OR \"atlas\") AND (fracture)"
-      ],
-      "competition": [
-        {
-          "title": "Brain Region-Specific Peptide and Proteomic Signatures Inform Alzheimer's Disease Biomarker Panels.",
-          "journal": "Journal of proteome research",
-          "date": "2026-11-06",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/42992893/",
-          "pmid": "42992893"
-        },
-        {
-          "title": "Transcriptomics-Coupled Proteomics Identifies CD36 as a Potential Radiation-Responsive Biomarker in Macrophages.",
-          "journal": "Journal of proteome research",
-          "date": "2026-11-06",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/42992867/",
-          "pmid": "42992867"
-        },
-        {
-          "title": "Motor Neurons in the Prothoracic Ganglion of the Praying Mantis, Tenodera sinensis.",
-          "journal": "The Journal of comparative neurology",
-          "date": "2026-11",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/42992466/",
-          "pmid": "42992466"
-        },
-        {
-          "title": "Integrated transcriptomic and proteomic analyses of the mechanisms of Citrobacter freundii-induced ''water bubble disease'' in Macrobrachium rosenbergii.",
-          "journal": "Frontiers in immunology",
-          "date": "2026",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/42991287/",
-          "pmid": "42991287"
-        },
-        {
-          "title": "Hypoxia-stimulated breast cancer-associated fibroblasts activation regulates glucose metabolism and facilitates progression of breast cancer.",
-          "journal": "Translational breast cancer research : a journal focusing on translational research in breast cancer",
-          "date": "2026",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/42991021/",
-          "pmid": "42991021"
-        }
-      ],
-      "unresolved_questions": [
-        "核心信号在独立人群、不同年龄与性别中是否稳定？",
-        "观察到的关联能否通过纵向、扰动或遗传工具支持因果解释？",
-        "该方法相对现有临床指标是否带来可量化的增益？"
-      ],
-      "transfer_questions": [
-        "能否用同一分析框架建立骨—肌联合衰老轨迹，并预测骨折或功能下降？",
-        "能否在DXA/CT、临床表型与组织组学之间建立可解释的多模态模型？",
-        "哪些细胞、分泌因子或器官网络节点可作为可验证干预靶点？"
-      ],
-      "data_needs": [
-        "UK Biobank",
-        "human tissue",
-        "animal experiment",
-        "omics"
-      ],
-      "score_components": {
-        "paradigm_novelty": 63,
-        "musculoskeletal_gap": 92,
-        "clinical_significance": 85,
-        "data_feasibility": 97,
-        "mechanistic_depth": 44,
-        "competition_urgency": 100
-      },
-      "score_reasons": {
-        "paradigm_novelty": "识别到 1 个范式信号：atlas。",
-        "musculoskeletal_gap": "骨/肌直接命中较少，迁移空间较大。",
-        "clinical_significance": "临床相关线索 5 个。",
-        "data_feasibility": "可获得数据/技术线索 5 个。",
-        "mechanistic_depth": "机制或因果线索 1 个。",
-        "competition_urgency": "当前二次检索返回 5 条潜在竞争记录。"
-      }
-    },
-    {
-      "id": 2151,
-      "source": "medrxiv",
-      "title": "Plausibly Causal Plasma Proteins in Psychiatric Disorders: A Proteogenomic Appraisal",
-      "title_key": "plausiblycausalplasmaproteinsinpsychiatricdisordersaproteogenomicappraisal",
-      "abstract": "Importance: Large-scale plasma proteomic studies have linked hundreds of proteins to psychiatric disorders, but it is unclear which reflect causal biology rather than confounding or consequences of illness. Objective: To determine which plasma proteins associated with depression, anxiety, bipolar disorder, and psychotic disorders have genetic evidence of a causal role. Design, Setting, and Participants: This proteogenomic study combined genetic analyses with cross-sectional and longitudinal analyses in the UK Biobank (UKB) cohort (N=52,615). Associations of 2,923 plasma proteins were tested using two-sample Mendelian randomisation (MR) and genetic colocalisation with common-variant protein quantitative trait loci (pQTLs) from the UK Biobank Pharma Proteomics Project (N=34,557). Findings were appraised via a rule-based framework combining instrument validity with genetic analyses using blood and brain expression quantitative trait loci (eQTLs) and rare-variant MR. Exposures: Measured and genetically proxied plasma protein levels. Main Outcomes and Measures: Prevalent and incident diagnoses of depression, anxiety, bipolar disorder, and psychotic disorders; summary statistics from genome-wide association studies (GWAS) for depression, anxiety, bipolar disorder, and schizophrenia. Results: A total of 1,685 proteins were involved in protein-disorder associations in UKB after multiple testing correction, of which 26 proteins (32 protein-disorder pairs) met both MR and colocalisation (MR false discovery rate <0.05 and posterior probability of colocalisation [≥]0.8). After independent genetic validation, 9 disorder-protein pairs involving 7 proteins (CD40, ADAM22, CDHR1, PDIA3, SEMA3F, DSG3, and DDR1) met criteria for credible causal evidence, led by CD40, an immune signalling receptor, for schizophrenia and bipolar disorder. Specifically, higher genetically predicted CD40 levels were associated with lower risk of schizophrenia (odds ratio [OR] 0.90; 95%CI 0.85-0.95) and bipolar disorder (OR 0.89; 95%CI 0.84-0.95), supported by directionally concordant colocalised brain eQTL and rare-variant MR evidence. Conclusions and Relevance: Few plasma protein associations with major psychiatric disorders had credible genetic support for causality, demonstrating that multi-layer appraisal across molecular layers, tissues, and genetic variant classes is required before nominating proteomic targets. CD40, an immune receptor targeted by drugs in clinical development, showed robust protective genetic support across schizophrenia and bipolar disorder, warranting focused mechanistic and therapeutic investigation.",
-      "journal": "medrxiv",
-      "published_date": "2026-11-26",
-      "doi": "10.64898/2026.07.10.26357744",
-      "pmid": null,
-      "url": "https://www.medrxiv.org/content/10.64898/2026.07.10.26357744",
-      "publication_status": "preprint",
-      "authors_json": "[\"Margelyte, R.\", \"Dardani, C.\", \"Hanson, A. L.\", \"Shen, X.\", \"Havdahl, A.\", \"Rai, D.\", \"McIntosh, A. M.\", \"Wray, N. R.\", \"Davey Smith, G.\", \"Hemani, G.\", \"Bullmore, E. T.\", \"Gaunt, T. R.\", \"Khandaker, G. M.\"]",
-      "raw_json": "{\"category\": \"psychiatry and clinical psychology\", \"published_doi\": \"NA\"}",
-      "first_seen_at": "2026-11-28T03:55:58+00:00",
-      "last_seen_at": "2026-11-29T03:03:37+00:00",
-      "article_id": 2151,
-      "track": "B",
-      "summary_json": "[\"这项研究聚焦“Plausibly Causal Plasma Proteins in Psychiatric Disorders: A Proteogenomic Appraisal”，核心对象来自 medrxiv。\", \"作者主要使用了蛋白质组学、纵向轨迹来回答研究问题。 摘要证据：Importance: Large-scale plasma proteomic studies have linked hundreds of proteins to psychiatric disorders, but it is unclear which reflect causal bio\", \"对肌骨研究者而言，价值不只在结论本身，更在于其研究设计、数据组合或分析范式能否被迁移。 摘要补充：Objective: To determine which plasma proteins associated with depression, anxiety, bipolar disorder, and psychotic disor\"]",
-      "new_paradigm": "可迁移的新范式是：蛋白质组学、纵向轨迹。重点应验证它是否改变了问题定义、测量尺度或因果识别能力。",
-      "why_now": "高通量分子测量与组织分辨率提高；大样本纵向队列和可复用数据资源出现。",
-      "musculoskeletal_link": "可把同一范式迁移到骨重塑、肌少症、骨折风险及骨—肌跨器官网络，并用DXA/CT或组织组学做外部验证。",
-      "secondary_queries_json": "[\"(\\\"proteomics\\\" OR \\\"longitudinal\\\") AND (bone)\", \"(\\\"proteomics\\\" OR \\\"longitudinal\\\") AND (osteoporosis)\", \"(\\\"proteomics\\\" OR \\\"longitudinal\\\") AND (muscle)\", \"(\\\"proteomics\\\" OR \\\"longitudinal\\\") AND (sarcopenia)\", \"(\\\"proteomics\\\" OR \\\"longitudinal\\\") AND (fracture)\"]",
-      "competition_json": "[{\"title\": \"Circulating tumor DNA for disease monitoring in bone sarcomas: clinical applications, challenges, and future perspectives.\", \"journal\": \"Frontiers in oncology\", \"date\": \"2026\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/43105605/\", \"pmid\": \"43105605\"}, {\"title\": \"Curvature-Based Morphotypes of the Distal Radius for Volar Plate Selection: A Computational Analysis of 100 Radii.\", \"journal\": \"Journal of hand surgery global online\", \"date\": \"2027-01\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/43105583/\", \"pmid\": \"43105583\"}, {\"title\": \"Use of school backpacks on musculoskeletal health in children and adolescents: A scoping review.\", \"journal\": \"Journal of education and health promotion\", \"date\": \"2026\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/43105573/\", \"pmid\": \"43105573\"}, {\"title\": \"Adaptive immunotherapy dosing in cancer: a structured narrative review and conceptual framework for future clinical investigation.\", \"journal\": \"Frontiers in oncology\", \"date\": \"2026\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/43105211/\", \"pmid\": \"43105211\"}, {\"title\": \"Histological features of paraspinal muscle asymmetry in adolescent idiopathic scoliosis: correlations of muscle size, fibrosis, fatty infiltration, and fiber-type transition with three-dimensional radiographic parameters.\", \"journal\": \"Frontiers in medicine\", \"date\": \"2026\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/43104890/\", \"pmid\": \"43104890\"}]",
-      "unresolved_json": "[\"核心信号在独立人群、不同年龄与性别中是否稳定？\", \"观察到的关联能否通过纵向、扰动或遗传工具支持因果解释？\", \"该方法相对现有临床指标是否带来可量化的增益？\"]",
-      "transfer_questions_json": "[\"能否用同一分析框架建立骨—肌联合衰老轨迹，并预测骨折或功能下降？\", \"能否在DXA/CT、临床表型与组织组学之间建立可解释的多模态模型？\", \"哪些细胞、分泌因子或器官网络节点可作为可验证干预靶点？\"]",
-      "data_needs_json": "[\"UK Biobank\", \"human tissue\", \"animal experiment\", \"omics\"]",
-      "novelty_status": "Directly studied",
-      "score_total": 77,
-      "score_components_json": "{\"paradigm_novelty\": 63, \"musculoskeletal_gap\": 92, \"clinical_significance\": 65, \"data_feasibility\": 97, \"mechanistic_depth\": 56, \"competition_urgency\": 100}",
-      "score_reasons_json": "{\"paradigm_novelty\": \"识别到 1 个范式信号：longitudinal。\", \"musculoskeletal_gap\": \"骨/肌直接命中较少，迁移空间较大。\", \"clinical_significance\": \"临床相关线索 3 个。\", \"data_feasibility\": \"可获得数据/技术线索 5 个。\", \"mechanistic_depth\": \"机制或因果线索 2 个。\", \"competition_urgency\": \"当前二次检索返回 5 条潜在竞争记录。\"}",
-      "generated_at": "2026-11-29T03:03:38+00:00",
-      "authors": [
-        "Margelyte, R.",
-        "Dardani, C.",
-        "Hanson, A. L.",
-        "Shen, X.",
-        "Havdahl, A.",
-        "Rai, D.",
-        "McIntosh, A. M.",
-        "Wray, N. R.",
-        "Davey Smith, G.",
-        "Hemani, G.",
-        "Bullmore, E. T.",
-        "Gaunt, T. R.",
-        "Khandaker, G. M."
-      ],
-      "summary_zh": [
-        "这项研究聚焦“Plausibly Causal Plasma Proteins in Psychiatric Disorders: A Proteogenomic Appraisal”，核心对象来自 medrxiv。",
-        "作者主要使用了蛋白质组学、纵向轨迹来回答研究问题。 摘要证据：Importance: Large-scale plasma proteomic studies have linked hundreds of proteins to psychiatric disorders, but it is unclear which reflect causal bio",
-        "对肌骨研究者而言，价值不只在结论本身，更在于其研究设计、数据组合或分析范式能否被迁移。 摘要补充：Objective: To determine which plasma proteins associated with depression, anxiety, bipolar disorder, and psychotic disor"
-      ],
-      "secondary_queries": [
-        "(\"proteomics\" OR \"longitudinal\") AND (bone)",
-        "(\"proteomics\" OR \"longitudinal\") AND (osteoporosis)",
-        "(\"proteomics\" OR \"longitudinal\") AND (muscle)",
-        "(\"proteomics\" OR \"longitudinal\") AND (sarcopenia)",
-        "(\"proteomics\" OR \"longitudinal\") AND (fracture)"
-      ],
-      "competition": [
-        {
-          "title": "Circulating tumor DNA for disease monitoring in bone sarcomas: clinical applications, challenges, and future perspectives.",
-          "journal": "Frontiers in oncology",
-          "date": "2026",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43105605/",
-          "pmid": "43105605"
-        },
-        {
-          "title": "Curvature-Based Morphotypes of the Distal Radius for Volar Plate Selection: A Computational Analysis of 100 Radii.",
-          "journal": "Journal of hand surgery global online",
-          "date": "2027-01",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43105583/",
-          "pmid": "43105583"
-        },
-        {
-          "title": "Use of school backpacks on musculoskeletal health in children and adolescents: A scoping review.",
-          "journal": "Journal of education and health promotion",
-          "date": "2026",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43105573/",
-          "pmid": "43105573"
-        },
-        {
-          "title": "Adaptive immunotherapy dosing in cancer: a structured narrative review and conceptual framework for future clinical investigation.",
-          "journal": "Frontiers in oncology",
-          "date": "2026",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43105211/",
-          "pmid": "43105211"
-        },
-        {
-          "title": "Histological features of paraspinal muscle asymmetry in adolescent idiopathic scoliosis: correlations of muscle size, fibrosis, fatty infiltration, and fiber-type transition with three-dimensional radiographic parameters.",
-          "journal": "Frontiers in medicine",
-          "date": "2026",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43104890/",
-          "pmid": "43104890"
-        }
-      ],
-      "unresolved_questions": [
-        "核心信号在独立人群、不同年龄与性别中是否稳定？",
-        "观察到的关联能否通过纵向、扰动或遗传工具支持因果解释？",
-        "该方法相对现有临床指标是否带来可量化的增益？"
-      ],
-      "transfer_questions": [
-        "能否用同一分析框架建立骨—肌联合衰老轨迹，并预测骨折或功能下降？",
-        "能否在DXA/CT、临床表型与组织组学之间建立可解释的多模态模型？",
-        "哪些细胞、分泌因子或器官网络节点可作为可验证干预靶点？"
-      ],
-      "data_needs": [
-        "UK Biobank",
-        "human tissue",
-        "animal experiment",
-        "omics"
-      ],
-      "score_components": {
-        "paradigm_novelty": 63,
-        "musculoskeletal_gap": 92,
-        "clinical_significance": 65,
-        "data_feasibility": 97,
-        "mechanistic_depth": 56,
-        "competition_urgency": 100
-      },
-      "score_reasons": {
-        "paradigm_novelty": "识别到 1 个范式信号：longitudinal。",
-        "musculoskeletal_gap": "骨/肌直接命中较少，迁移空间较大。",
-        "clinical_significance": "临床相关线索 3 个。",
-        "data_feasibility": "可获得数据/技术线索 5 个。",
-        "mechanistic_depth": "机制或因果线索 2 个。",
         "competition_urgency": "当前二次检索返回 5 条潜在竞争记录。"
       }
     }
@@ -932,129 +926,6 @@
       }
     },
     {
-      "id": 1426,
-      "source": "pubmed",
-      "title": "Osteosarcopenia as a Systems-Level Failure of the Bone-Muscle Functional Unit.",
-      "title_key": "osteosarcopeniaasasystemslevelfailureofthebonemusclefunctionalunit",
-      "abstract": "Osteosarcopenia-osteoporosis co-occurring with sarcopenia-has a pooled prevalence of 18.5% in older adults (range 5-37%) and carries increased risks of fracture (HR 2.13, 95% CI 1.61-2.81), falls (HR 1.54, 95% CI 1.20-1.97), and mortality (HR 1.75, 95% CI 1.34-2.28). Often framed as simple coexistence, osteosarcopenia is proposed as a systems-level disorder of interconnected bone-muscle degeneration. We synthesize evidence from molecular biology, systems physiology, and translational research showing that osteosarcopenia is a systems-level failure of the bone-muscle functional unit, a highly integrated structure maintained by bidirectional mechanical coupling, osteokine-myokine exchange, and shared intracellular signaling pathways. We examine how intrinsic aging mechanisms (genomic and epigenetic drift, transcriptional reprogramming, structural co-degeneration, and metabolic-mechanical decoupling) and systemic drivers (inflammaging, adipose dysfunction, gut dysbiosis, and hormonal decline) converge to reconfigure this crosstalk from a homeostatic regulator into a pathological amplifier. At the center of this process is a vicious cycle of declining osteocalcin and irisin alongside rising sclerostin, FGF23, and myostatin, propagated through shared signaling hubs (Wnt/β-catenin, TGF-β/Smad, IGF-1/Akt/FOXO, and NF-κB) and sustained by gut-bone-muscle axes. We advance this systems-level framing as an integrative hypothesis rather than established fact: more-than-additive risk and synergistic treatment effects are not yet demonstrated in humans. Actionable now are dual-tissue screening, guideline-based treatment of each component, and combined exercise and nutritional strategies; biomarker-guided care and crosstalk-targeted pharmacology await prospective validation. Mechanistic claims in this review are primarily supported by preclinical evidence; human causal evidence remains incomplete. Full statement in Online Resource 1.",
-      "journal": "Current osteoporosis reports",
-      "published_date": "2026-11-03",
-      "doi": "10.1007/s11914-026-00991-0",
-      "pmid": "42975735",
-      "url": "https://pubmed.ncbi.nlm.nih.gov/42975735/",
-      "publication_status": "peer-reviewed",
-      "authors_json": "[\"Haoran Dai\", \"Jingyang Liu\", \"Wanli Zang\", \"Li Feng Tan\", \"Frederick Koh\", \"Karen M Knapp\", \"Chen Zhu\", \"Weiwei Zhang\"]",
-      "raw_json": "{}",
-      "first_seen_at": "2026-11-04T02:22:36+00:00",
-      "last_seen_at": "2026-11-04T02:22:36+00:00",
-      "article_id": 1426,
-      "track": "A",
-      "summary_json": "[\"这项研究聚焦“Osteosarcopenia as a Systems-Level Failure of the Bone-Muscle Functional Unit.”，核心对象来自 Current osteoporosis reports。\", \"作者主要使用了队列/实验与统计分析来回答研究问题。 摘要证据：Osteosarcopenia-osteoporosis co-occurring with sarcopenia-has a pooled prevalence of 18.5% in older adults (range 5-37%) and carries increased risks o\", \"对肌骨研究者而言，价值不只在结论本身，更在于其研究设计、数据组合或分析范式能否被迁移。 摘要补充：Often framed as simple coexistence, osteosarcopenia is proposed as a systems-level disorder of interconnected bone-muscl\"]",
-      "new_paradigm": "可迁移的新范式是：将既有研究问题转化为可复用的数据与验证流程。重点应验证它是否改变了问题定义、测量尺度或因果识别能力。",
-      "why_now": "大样本纵向队列和可复用数据资源出现。",
-      "musculoskeletal_link": "该工作已直接涉及肌骨主题；下一步应关注能否扩展到骨—肌互作、疾病分层与干预反应。",
-      "secondary_queries_json": "[\"(\\\"osteoporosis\\\" OR \\\"sarcopenia\\\") AND (bone)\", \"(\\\"osteoporosis\\\" OR \\\"sarcopenia\\\") AND (osteoporosis)\", \"(\\\"osteoporosis\\\" OR \\\"sarcopenia\\\") AND (muscle)\", \"(\\\"osteoporosis\\\" OR \\\"sarcopenia\\\") AND (sarcopenia)\", \"(\\\"osteoporosis\\\" OR \\\"sarcopenia\\\") AND (fracture)\"]",
-      "competition_json": "[{\"title\": \"Impact of sarcopenia on clinical outcomes after endoscopic and endovascular interventions for bleeding gastric varices: A multi-center real-world study.\", \"journal\": \"Indian journal of gastroenterology : official journal of the Indian Society of Gastroenterology\", \"date\": \"2026-11-03\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/42975867/\", \"pmid\": \"42975867\"}, {\"title\": \"Prognostic value of the red blood cell distribution width-to-albumin ratio in alcohol-related sarcopenia.\", \"journal\": \"Internal and emergency medicine\", \"date\": \"2026-11-03\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/42975796/\", \"pmid\": \"42975796\"}, {\"title\": \"Healthy Eating Index and Bone in Obesity.\", \"journal\": \"Current osteoporosis reports\", \"date\": \"2026-11-03\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/42975791/\", \"pmid\": \"42975791\"}, {\"title\": \"Revitalizing aging muscles: harnessing NAD⁺, sirtuins, and exercise to combat sarcopenia.\", \"journal\": \"Journal of bioenergetics and biomembranes\", \"date\": \"2026-11-03\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/42975750/\", \"pmid\": \"42975750\"}, {\"title\": \"Osteosarcopenia as a Systems-Level Failure of the Bone-Muscle Functional Unit.\", \"journal\": \"Current osteoporosis reports\", \"date\": \"2026-11-03\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/42975735/\", \"pmid\": \"42975735\"}]",
-      "unresolved_json": "[\"核心信号在独立人群、不同年龄与性别中是否稳定？\", \"观察到的关联能否通过纵向、扰动或遗传工具支持因果解释？\", \"该方法相对现有临床指标是否带来可量化的增益？\"]",
-      "transfer_questions_json": "[\"能否用同一分析框架建立骨—肌联合衰老轨迹，并预测骨折或功能下降？\", \"能否在DXA/CT、临床表型与组织组学之间建立可解释的多模态模型？\", \"哪些细胞、分泌因子或器官网络节点可作为可验证干预靶点？\"]",
-      "data_needs_json": "[\"hospital DXA\", \"human tissue\", \"animal experiment\"]",
-      "novelty_status": "Directly studied",
-      "score_total": 68,
-      "score_components_json": "{\"paradigm_novelty\": 51, \"musculoskeletal_gap\": 58, \"clinical_significance\": 85, \"data_feasibility\": 53, \"mechanistic_depth\": 80, \"competition_urgency\": 100}",
-      "score_reasons_json": "{\"paradigm_novelty\": \"识别到 1 个范式信号：resource。\", \"musculoskeletal_gap\": \"研究对象已在肌骨领域，重点看是否形成方法学增量。\", \"clinical_significance\": \"临床相关线索 5 个。\", \"data_feasibility\": \"可获得数据/技术线索 1 个。\", \"mechanistic_depth\": \"机制或因果线索 4 个。\", \"competition_urgency\": \"当前二次检索返回 5 条潜在竞争记录。\"}",
-      "generated_at": "2026-11-04T02:22:41+00:00",
-      "authors": [
-        "Haoran Dai",
-        "Jingyang Liu",
-        "Wanli Zang",
-        "Li Feng Tan",
-        "Frederick Koh",
-        "Karen M Knapp",
-        "Chen Zhu",
-        "Weiwei Zhang"
-      ],
-      "summary_zh": [
-        "这项研究聚焦“Osteosarcopenia as a Systems-Level Failure of the Bone-Muscle Functional Unit.”，核心对象来自 Current osteoporosis reports。",
-        "作者主要使用了队列/实验与统计分析来回答研究问题。 摘要证据：Osteosarcopenia-osteoporosis co-occurring with sarcopenia-has a pooled prevalence of 18.5% in older adults (range 5-37%) and carries increased risks o",
-        "对肌骨研究者而言，价值不只在结论本身，更在于其研究设计、数据组合或分析范式能否被迁移。 摘要补充：Often framed as simple coexistence, osteosarcopenia is proposed as a systems-level disorder of interconnected bone-muscl"
-      ],
-      "secondary_queries": [
-        "(\"osteoporosis\" OR \"sarcopenia\") AND (bone)",
-        "(\"osteoporosis\" OR \"sarcopenia\") AND (osteoporosis)",
-        "(\"osteoporosis\" OR \"sarcopenia\") AND (muscle)",
-        "(\"osteoporosis\" OR \"sarcopenia\") AND (sarcopenia)",
-        "(\"osteoporosis\" OR \"sarcopenia\") AND (fracture)"
-      ],
-      "competition": [
-        {
-          "title": "Impact of sarcopenia on clinical outcomes after endoscopic and endovascular interventions for bleeding gastric varices: A multi-center real-world study.",
-          "journal": "Indian journal of gastroenterology : official journal of the Indian Society of Gastroenterology",
-          "date": "2026-11-03",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/42975867/",
-          "pmid": "42975867"
-        },
-        {
-          "title": "Prognostic value of the red blood cell distribution width-to-albumin ratio in alcohol-related sarcopenia.",
-          "journal": "Internal and emergency medicine",
-          "date": "2026-11-03",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/42975796/",
-          "pmid": "42975796"
-        },
-        {
-          "title": "Healthy Eating Index and Bone in Obesity.",
-          "journal": "Current osteoporosis reports",
-          "date": "2026-11-03",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/42975791/",
-          "pmid": "42975791"
-        },
-        {
-          "title": "Revitalizing aging muscles: harnessing NAD⁺, sirtuins, and exercise to combat sarcopenia.",
-          "journal": "Journal of bioenergetics and biomembranes",
-          "date": "2026-11-03",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/42975750/",
-          "pmid": "42975750"
-        },
-        {
-          "title": "Osteosarcopenia as a Systems-Level Failure of the Bone-Muscle Functional Unit.",
-          "journal": "Current osteoporosis reports",
-          "date": "2026-11-03",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/42975735/",
-          "pmid": "42975735"
-        }
-      ],
-      "unresolved_questions": [
-        "核心信号在独立人群、不同年龄与性别中是否稳定？",
-        "观察到的关联能否通过纵向、扰动或遗传工具支持因果解释？",
-        "该方法相对现有临床指标是否带来可量化的增益？"
-      ],
-      "transfer_questions": [
-        "能否用同一分析框架建立骨—肌联合衰老轨迹，并预测骨折或功能下降？",
-        "能否在DXA/CT、临床表型与组织组学之间建立可解释的多模态模型？",
-        "哪些细胞、分泌因子或器官网络节点可作为可验证干预靶点？"
-      ],
-      "data_needs": [
-        "hospital DXA",
-        "human tissue",
-        "animal experiment"
-      ],
-      "score_components": {
-        "paradigm_novelty": 51,
-        "musculoskeletal_gap": 58,
-        "clinical_significance": 85,
-        "data_feasibility": 53,
-        "mechanistic_depth": 80,
-        "competition_urgency": 100
-      },
-      "score_reasons": {
-        "paradigm_novelty": "识别到 1 个范式信号：resource。",
-        "musculoskeletal_gap": "研究对象已在肌骨领域，重点看是否形成方法学增量。",
-        "clinical_significance": "临床相关线索 5 个。",
-        "data_feasibility": "可获得数据/技术线索 1 个。",
-        "mechanistic_depth": "机制或因果线索 4 个。",
-        "competition_urgency": "当前二次检索返回 5 条潜在竞争记录。"
-      }
-    },
-    {
       "id": 1289,
       "source": "pubmed",
       "title": "Obesity and skeletal fragility: revisiting an old paradigm.",
@@ -1289,9 +1160,251 @@
         "mechanistic_depth": "机制或因果线索 5 个。",
         "competition_urgency": "当前二次检索返回 5 条潜在竞争记录。"
       }
+    },
+    {
+      "id": 1681,
+      "source": "pubmed",
+      "title": "Premature immune aging in obesity: a testable framework linking immunosenescence, metaflammation, and multiorgan dysfunction.",
+      "title_key": "prematureimmuneaginginobesityatestableframeworklinkingimmunosenescencemetaflammationandmultiorgandysfunction",
+      "abstract": "Obesity is a chronic immunometabolic disorder associated with alterations in biological aging pathways and increased risks of type 2 diabetes mellitus, cardiovascular disease, metabolic dysfunction-associated steatotic liver disease, chronic kidney disease, neurodegeneration, and cancer. Obesity and chronological aging share several characteristics, including low-grade inflammation, cellular senescence, mitochondrial dysfunction, oxidative stress, epigenetic alterations, and immune remodeling. However, these similarities do not necessarily establish accelerated biological immune aging. This review critically evaluates obesity-associated immunosenescence, metaflammation, and multiorgan dysfunction by examining supporting and conflicting findings, alternative explanations, methodological limitations, and therapeutic evidence. Although experimental and observational studies report alterations in lymphocyte differentiation, innate immune function, inflammatory signaling, and selected biological-age markers, these findings are not uniformly observed across immune-cell populations, tissues, or metabolic phenotypes. Metabolically healthy obesity, tissue-dependent epigenetic aging, and differences between human and animal findings challenge the interpretation of obesity as a universal accelerator of immunosenescence. Furthermore, chronological age, cytomegalovirus infection, sex-related differences, adiposity distribution, and metabolic comorbidities complicate attributing immune alterations specifically to obesity. The proposed immunosenescence-metaflammation-multiorgan dysfunction framework therefore remains a testable mechanistic hypothesis rather than an established causal pathway. Although immune-cell phenotypes, epigenetic clocks, inflammatory mediators, and multi-omics signatures may help characterize obesity-associated immune dysfunction, their specificity, longitudinal validity, and clinical utility remain insufficiently established. Nutritional interventions, exercise, bariatric surgery, and pharmacological treatments can improve selected metabolic and inflammatory outcomes, but these improvements do not necessarily demonstrate sustained reversal of biological immune aging. By critically comparing supportive evidence with contradictory observations and unresolved causal relationships, this review identifies the principal limitations of current mechanistic, biomarker, and therapeutic research. Future studies should prioritize longitudinal immune profiling, direct functional assessment, tissue- and sex-specific analyses, causal validation, and controlled interventions incorporating validated immune-aging endpoints to determine whether premature immune aging is a measurable and therapeutically modifiable consequence of obesity.",
+      "journal": "Immunologic research",
+      "published_date": "2026-11-12",
+      "doi": "10.1002/mco2.70169",
+      "pmid": "43018858",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43018858/",
+      "publication_status": "peer-reviewed",
+      "authors_json": "[\"Seerwan Hamadameen Sulaiman\", \"Rebaz Anwar Omer\", \"Hunar Yasin Muhammad\", \"Amjad Mahmood Qadir\", \"Hemn A H Barzani\"]",
+      "raw_json": "{}",
+      "first_seen_at": "2026-11-13T02:39:25+00:00",
+      "last_seen_at": "2026-11-13T02:39:25+00:00",
+      "article_id": 1681,
+      "track": "A",
+      "summary_json": "[\"这项研究聚焦“Premature immune aging in obesity: a testable framework linking immunosenescence, metaflammation, and multiorgan dysfunction.”，核心对象来自 Immunologic research。\", \"作者主要使用了纵向轨迹来回答研究问题。 摘要证据：Obesity is a chronic immunometabolic disorder associated with alterations in biological aging pathways and increased risks of type 2 diabetes mellitus\", \"对肌骨研究者而言，价值不只在结论本身，更在于其研究设计、数据组合或分析范式能否被迁移。 摘要补充：Obesity and chronological aging share several characteristics, including low-grade inflammation, cellular senescence, mi\"]",
+      "new_paradigm": "可迁移的新范式是：纵向轨迹。重点应验证它是否改变了问题定义、测量尺度或因果识别能力。",
+      "why_now": "高通量分子测量与组织分辨率提高；大样本纵向队列和可复用数据资源出现。",
+      "musculoskeletal_link": "该工作已直接涉及肌骨主题；下一步应关注能否扩展到骨—肌互作、疾病分层与干预反应。",
+      "secondary_queries_json": "[\"(\\\"longitudinal\\\") AND (bone)\", \"(\\\"longitudinal\\\") AND (osteoporosis)\", \"(\\\"longitudinal\\\") AND (muscle)\", \"(\\\"longitudinal\\\") AND (sarcopenia)\", \"(\\\"longitudinal\\\") AND (fracture)\"]",
+      "competition_json": "[{\"title\": \"Longitudinal pulmonary outcomes after posterior spinal fusion in Duchenne muscular dystrophy: a retrospective cohort study.\", \"journal\": \"European journal of orthopaedic surgery & traumatology : orthopedie traumatologie\", \"date\": \"2026-11-12\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/43018773/\", \"pmid\": \"43018773\"}, {\"title\": \"HbA1c and skeletal muscle health in type 2 diabetes: phenotype-specific associations across different analytical directions and mechanistic insights.\", \"journal\": \"Frontiers in endocrinology\", \"date\": \"2026\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/43017360/\", \"pmid\": \"43017360\"}, {\"title\": \"Lactate metabolic plasticity across the menopausal transition: a hypothesis-generating framework linking ovarian hormone variability, exercise, and skeletal muscle remodeling.\", \"journal\": \"Frontiers in physiology\", \"date\": \"2026\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/43017354/\", \"pmid\": \"43017354\"}, {\"title\": \"Beyond functional disability: longitudinal joint trajectories of muscle strength and walking speed and their association with new-onset diabetes risk among older adults without ADL impairment.\", \"journal\": \"Frontiers in endocrinology\", \"date\": \"2026\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/43016806/\", \"pmid\": \"43016806\"}, {\"title\": \"Endplate-to-endplate cement contact and 24-month outcomes after unilateral percutaneous vertebroplasty for osteoporotic vertebral compression fractures: a single-center retrospective cohort study.\", \"journal\": \"Frontiers in surgery\", \"date\": \"2026\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/43016682/\", \"pmid\": \"43016682\"}]",
+      "unresolved_json": "[\"核心信号在独立人群、不同年龄与性别中是否稳定？\", \"观察到的关联能否通过纵向、扰动或遗传工具支持因果解释？\", \"该方法相对现有临床指标是否带来可量化的增益？\"]",
+      "transfer_questions_json": "[\"能否用同一分析框架建立骨—肌联合衰老轨迹，并预测骨折或功能下降？\", \"能否在DXA/CT、临床表型与组织组学之间建立可解释的多模态模型？\", \"哪些细胞、分泌因子或器官网络节点可作为可验证干预靶点？\"]",
+      "data_needs_json": "[\"human tissue\", \"animal experiment\", \"omics\"]",
+      "novelty_status": "Directly studied",
+      "score_total": 67,
+      "score_components_json": "{\"paradigm_novelty\": 64, \"musculoskeletal_gap\": 58, \"clinical_significance\": 65, \"data_feasibility\": 53, \"mechanistic_depth\": 80, \"competition_urgency\": 100}",
+      "score_reasons_json": "{\"paradigm_novelty\": \"识别到 2 个范式信号：longitudinal, clock。\", \"musculoskeletal_gap\": \"研究对象已在肌骨领域，重点看是否形成方法学增量。\", \"clinical_significance\": \"临床相关线索 3 个。\", \"data_feasibility\": \"可获得数据/技术线索 1 个。\", \"mechanistic_depth\": \"机制或因果线索 4 个。\", \"competition_urgency\": \"当前二次检索返回 5 条潜在竞争记录。\"}",
+      "generated_at": "2026-11-13T02:39:31+00:00",
+      "authors": [
+        "Seerwan Hamadameen Sulaiman",
+        "Rebaz Anwar Omer",
+        "Hunar Yasin Muhammad",
+        "Amjad Mahmood Qadir",
+        "Hemn A H Barzani"
+      ],
+      "summary_zh": [
+        "这项研究聚焦“Premature immune aging in obesity: a testable framework linking immunosenescence, metaflammation, and multiorgan dysfunction.”，核心对象来自 Immunologic research。",
+        "作者主要使用了纵向轨迹来回答研究问题。 摘要证据：Obesity is a chronic immunometabolic disorder associated with alterations in biological aging pathways and increased risks of type 2 diabetes mellitus",
+        "对肌骨研究者而言，价值不只在结论本身，更在于其研究设计、数据组合或分析范式能否被迁移。 摘要补充：Obesity and chronological aging share several characteristics, including low-grade inflammation, cellular senescence, mi"
+      ],
+      "secondary_queries": [
+        "(\"longitudinal\") AND (bone)",
+        "(\"longitudinal\") AND (osteoporosis)",
+        "(\"longitudinal\") AND (muscle)",
+        "(\"longitudinal\") AND (sarcopenia)",
+        "(\"longitudinal\") AND (fracture)"
+      ],
+      "competition": [
+        {
+          "title": "Longitudinal pulmonary outcomes after posterior spinal fusion in Duchenne muscular dystrophy: a retrospective cohort study.",
+          "journal": "European journal of orthopaedic surgery & traumatology : orthopedie traumatologie",
+          "date": "2026-11-12",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43018773/",
+          "pmid": "43018773"
+        },
+        {
+          "title": "HbA1c and skeletal muscle health in type 2 diabetes: phenotype-specific associations across different analytical directions and mechanistic insights.",
+          "journal": "Frontiers in endocrinology",
+          "date": "2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43017360/",
+          "pmid": "43017360"
+        },
+        {
+          "title": "Lactate metabolic plasticity across the menopausal transition: a hypothesis-generating framework linking ovarian hormone variability, exercise, and skeletal muscle remodeling.",
+          "journal": "Frontiers in physiology",
+          "date": "2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43017354/",
+          "pmid": "43017354"
+        },
+        {
+          "title": "Beyond functional disability: longitudinal joint trajectories of muscle strength and walking speed and their association with new-onset diabetes risk among older adults without ADL impairment.",
+          "journal": "Frontiers in endocrinology",
+          "date": "2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43016806/",
+          "pmid": "43016806"
+        },
+        {
+          "title": "Endplate-to-endplate cement contact and 24-month outcomes after unilateral percutaneous vertebroplasty for osteoporotic vertebral compression fractures: a single-center retrospective cohort study.",
+          "journal": "Frontiers in surgery",
+          "date": "2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43016682/",
+          "pmid": "43016682"
+        }
+      ],
+      "unresolved_questions": [
+        "核心信号在独立人群、不同年龄与性别中是否稳定？",
+        "观察到的关联能否通过纵向、扰动或遗传工具支持因果解释？",
+        "该方法相对现有临床指标是否带来可量化的增益？"
+      ],
+      "transfer_questions": [
+        "能否用同一分析框架建立骨—肌联合衰老轨迹，并预测骨折或功能下降？",
+        "能否在DXA/CT、临床表型与组织组学之间建立可解释的多模态模型？",
+        "哪些细胞、分泌因子或器官网络节点可作为可验证干预靶点？"
+      ],
+      "data_needs": [
+        "human tissue",
+        "animal experiment",
+        "omics"
+      ],
+      "score_components": {
+        "paradigm_novelty": 64,
+        "musculoskeletal_gap": 58,
+        "clinical_significance": 65,
+        "data_feasibility": 53,
+        "mechanistic_depth": 80,
+        "competition_urgency": 100
+      },
+      "score_reasons": {
+        "paradigm_novelty": "识别到 2 个范式信号：longitudinal, clock。",
+        "musculoskeletal_gap": "研究对象已在肌骨领域，重点看是否形成方法学增量。",
+        "clinical_significance": "临床相关线索 3 个。",
+        "data_feasibility": "可获得数据/技术线索 1 个。",
+        "mechanistic_depth": "机制或因果线索 4 个。",
+        "competition_urgency": "当前二次检索返回 5 条潜在竞争记录。"
+      }
     }
   ],
   "candidates": [
+    {
+      "id": 2249,
+      "source": "biorxiv",
+      "title": "ImmunoCAR Atlas: a pan-immune single-cell resource for dissecting CAR-T therapy response across patient cohorts",
+      "title_key": "immunocaratlasapanimmunesinglecellresourcefordissectingcarttherapyresponseacrosspatientcohorts",
+      "abstract": "Chimeric antigen receptor (CAR) T-cell therapy has transformed treatment for relapsed/refractory hematologic malignancies, yet 40-60% of patients relapse within one to two years, and the immune correlates separating durable responders from non-responders remain poorly defined. Single-cell transcriptomics has been widely applied to CAR-T cohorts, but the resulting data remain fragmented across small, underpowered studies with inconsistent metadata, tissue sources, sampling timepoints, and annotation schemes, and existing immune atlases each address only part of this problem. Here we present ImmunoCAR Atlas (https://car-t-atlas.igib.res.in/), a harmonized, patient-stratified single-cell resource comprising 5.7 million cells from 1,085 samples and 584 clinically annotated patients, spanning three cancer indications and four FDA-approved CAR-T products, integrated into 16 scVI-corrected reference atlases with patient-level responder/non-responder annotation. Unlike prior resources, ImmunoCAR Atlas preserves the full pan-immune tumor microenvironment, links longitudinal pre- and post-infusion samples to standardized clinical outcomes, and provides an interactive interface with dedicated analytical modules for exploring patient and cellular composition, cell-population shifts, differential gene expression, and cell-cell communication between responders and non-responders. The atlas features four purpose-built tools: metaCIDER (Meta-analysis of Cross-study Immune Differentially Expressed Response genes), which identifies genes consistently associated with response or resistance across datasets; CellMARK (Cross-Atlas Cell Marker Discovery), which nominates reproducible cell-type markers distinguishing response groups; CAR-T RSS (CAR-T Response Signature Score), which validates metaCIDER-nominated or user-supplied gene signatures; and a Gene Search module, which allows users to query genes of interest and explore their associations with responder and non-responder groups across datasets. To our knowledge, ImmunoCAR Atlas is the first harmonized single-cell CAR-T resource to integrate clinical annotations, response-centric analytical modules, and downloadable reference atlases in a single platform facilitating mechanistic studies and the discovery of robust, reproducible biomarkers of CAR-T response and resistance across the treatment continuum.",
+      "journal": "biorxiv",
+      "published_date": "2026-11-28",
+      "doi": "10.64898/2026.11.23.768526",
+      "pmid": null,
+      "url": "https://www.biorxiv.org/content/10.64898/2026.11.23.768526",
+      "publication_status": "preprint",
+      "authors_json": "[\"Jain, K.\", \"Sharma, T. N.\", \"Ansari, A.\", \"Rathore, D. S.\", \"Jit, S.\", \"Dev, R. R.\", \"Bhalla, S.\"]",
+      "raw_json": "{\"category\": \"cancer biology\", \"published_doi\": \"NA\"}",
+      "first_seen_at": "2026-12-01T10:57:19+00:00",
+      "last_seen_at": "2026-12-01T10:57:19+00:00",
+      "article_id": 2249,
+      "track": "B",
+      "summary_json": "[\"这项研究聚焦“ImmunoCAR Atlas: a pan-immune single-cell resource for dissecting CAR-T therapy response across patient cohorts”，核心对象来自 biorxiv。\", \"作者主要使用了单细胞分析、纵向轨迹、细胞间通讯推断来回答研究问题。 摘要证据：Chimeric antigen receptor (CAR) T-cell therapy has transformed treatment for relapsed/refractory hematologic malignancies, yet 40-60% of patients rela\", \"对肌骨研究者而言，价值不只在结论本身，更在于其研究设计、数据组合或分析范式能否被迁移。 摘要补充：Single-cell transcriptomics has been widely applied to CAR-T cohorts, but the resulting data remain fragmented across sm\"]",
+      "new_paradigm": "可迁移的新范式是：单细胞分析、纵向轨迹、细胞间通讯推断、图谱/资源。重点应验证它是否改变了问题定义、测量尺度或因果识别能力。",
+      "why_now": "高通量分子测量与组织分辨率提高；大样本纵向队列和可复用数据资源出现。",
+      "musculoskeletal_link": "可把同一范式迁移到骨重塑、肌少症、骨折风险及骨—肌跨器官网络，并用DXA/CT或组织组学做外部验证。",
+      "secondary_queries_json": "[\"(\\\"single-cell\\\" OR \\\"longitudinal\\\" OR \\\"cell-cell communication\\\") AND (bone)\", \"(\\\"single-cell\\\" OR \\\"longitudinal\\\" OR \\\"cell-cell communication\\\") AND (osteoporosis)\", \"(\\\"single-cell\\\" OR \\\"longitudinal\\\" OR \\\"cell-cell communication\\\") AND (muscle)\", \"(\\\"single-cell\\\" OR \\\"longitudinal\\\" OR \\\"cell-cell communication\\\") AND (sarcopenia)\", \"(\\\"single-cell\\\" OR \\\"longitudinal\\\" OR \\\"cell-cell communication\\\") AND (fracture)\"]",
+      "competition_json": "[{\"title\": \"CRISPR-mediated Sirt1 loss disrupts EGP chondrocyte organization by impairing cell motility and resistance to oxidative stress.\", \"journal\": \"Frontiers in endocrinology\", \"date\": \"2026\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/43115684/\", \"pmid\": \"43115684\"}, {\"title\": \"The skull marrow-meninges-brain interface in Alzheimer's disease with a focus on amyloid-associated immune remodeling.\", \"journal\": \"Frontiers in aging neuroscience\", \"date\": \"2026\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/43115566/\", \"pmid\": \"43115566\"}, {\"title\": \"A method for simultaneous analysis of miRNA and protein at single-cell level using flow cytometry.\", \"journal\": \"Frontiers in allergy\", \"date\": \"2026\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/43115282/\", \"pmid\": \"43115282\"}, {\"title\": \"Clinical facial weakness and multimodal electrophysiology in amyotrophic lateral sclerosis: motor unit number index, nerve conduction, and blink reflex.\", \"journal\": \"Frontiers in neurology\", \"date\": \"2026\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/43115104/\", \"pmid\": \"43115104\"}, {\"title\": \"Longitudinal Changes in Physical Function and Body Composition in Individuals with Chronic Stroke: An Ambispective Cohort Study.\", \"journal\": \"Journal of musculoskeletal & neuronal interactions\", \"date\": \"2026-12-01\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/43114985/\", \"pmid\": \"43114985\"}]",
+      "unresolved_json": "[\"核心信号在独立人群、不同年龄与性别中是否稳定？\", \"观察到的关联能否通过纵向、扰动或遗传工具支持因果解释？\", \"该方法相对现有临床指标是否带来可量化的增益？\"]",
+      "transfer_questions_json": "[\"能否用同一分析框架建立骨—肌联合衰老轨迹，并预测骨折或功能下降？\", \"能否在DXA/CT、临床表型与组织组学之间建立可解释的多模态模型？\", \"哪些细胞、分泌因子或器官网络节点可作为可验证干预靶点？\"]",
+      "data_needs_json": "[\"human tissue\", \"animal experiment\", \"omics\"]",
+      "novelty_status": "Adjacent studies exist",
+      "score_total": 84,
+      "score_components_json": "{\"paradigm_novelty\": 100, \"musculoskeletal_gap\": 92, \"clinical_significance\": 85, \"data_feasibility\": 64, \"mechanistic_depth\": 56, \"competition_urgency\": 100}",
+      "score_reasons_json": "{\"paradigm_novelty\": \"识别到 4 个范式信号：single-cell, longitudinal, atlas, resource。\", \"musculoskeletal_gap\": \"骨/肌直接命中较少，迁移空间较大。\", \"clinical_significance\": \"临床相关线索 5 个。\", \"data_feasibility\": \"可获得数据/技术线索 2 个。\", \"mechanistic_depth\": \"机制或因果线索 2 个。\", \"competition_urgency\": \"当前二次检索返回 5 条潜在竞争记录。\"}",
+      "generated_at": "2026-12-01T10:57:19+00:00",
+      "authors": [
+        "Jain, K.",
+        "Sharma, T. N.",
+        "Ansari, A.",
+        "Rathore, D. S.",
+        "Jit, S.",
+        "Dev, R. R.",
+        "Bhalla, S."
+      ],
+      "summary_zh": [
+        "这项研究聚焦“ImmunoCAR Atlas: a pan-immune single-cell resource for dissecting CAR-T therapy response across patient cohorts”，核心对象来自 biorxiv。",
+        "作者主要使用了单细胞分析、纵向轨迹、细胞间通讯推断来回答研究问题。 摘要证据：Chimeric antigen receptor (CAR) T-cell therapy has transformed treatment for relapsed/refractory hematologic malignancies, yet 40-60% of patients rela",
+        "对肌骨研究者而言，价值不只在结论本身，更在于其研究设计、数据组合或分析范式能否被迁移。 摘要补充：Single-cell transcriptomics has been widely applied to CAR-T cohorts, but the resulting data remain fragmented across sm"
+      ],
+      "secondary_queries": [
+        "(\"single-cell\" OR \"longitudinal\" OR \"cell-cell communication\") AND (bone)",
+        "(\"single-cell\" OR \"longitudinal\" OR \"cell-cell communication\") AND (osteoporosis)",
+        "(\"single-cell\" OR \"longitudinal\" OR \"cell-cell communication\") AND (muscle)",
+        "(\"single-cell\" OR \"longitudinal\" OR \"cell-cell communication\") AND (sarcopenia)",
+        "(\"single-cell\" OR \"longitudinal\" OR \"cell-cell communication\") AND (fracture)"
+      ],
+      "competition": [
+        {
+          "title": "CRISPR-mediated Sirt1 loss disrupts EGP chondrocyte organization by impairing cell motility and resistance to oxidative stress.",
+          "journal": "Frontiers in endocrinology",
+          "date": "2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43115684/",
+          "pmid": "43115684"
+        },
+        {
+          "title": "The skull marrow-meninges-brain interface in Alzheimer's disease with a focus on amyloid-associated immune remodeling.",
+          "journal": "Frontiers in aging neuroscience",
+          "date": "2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43115566/",
+          "pmid": "43115566"
+        },
+        {
+          "title": "A method for simultaneous analysis of miRNA and protein at single-cell level using flow cytometry.",
+          "journal": "Frontiers in allergy",
+          "date": "2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43115282/",
+          "pmid": "43115282"
+        },
+        {
+          "title": "Clinical facial weakness and multimodal electrophysiology in amyotrophic lateral sclerosis: motor unit number index, nerve conduction, and blink reflex.",
+          "journal": "Frontiers in neurology",
+          "date": "2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43115104/",
+          "pmid": "43115104"
+        },
+        {
+          "title": "Longitudinal Changes in Physical Function and Body Composition in Individuals with Chronic Stroke: An Ambispective Cohort Study.",
+          "journal": "Journal of musculoskeletal & neuronal interactions",
+          "date": "2026-12-01",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43114985/",
+          "pmid": "43114985"
+        }
+      ],
+      "unresolved_questions": [
+        "核心信号在独立人群、不同年龄与性别中是否稳定？",
+        "观察到的关联能否通过纵向、扰动或遗传工具支持因果解释？",
+        "该方法相对现有临床指标是否带来可量化的增益？"
+      ],
+      "transfer_questions": [
+        "能否用同一分析框架建立骨—肌联合衰老轨迹，并预测骨折或功能下降？",
+        "能否在DXA/CT、临床表型与组织组学之间建立可解释的多模态模型？",
+        "哪些细胞、分泌因子或器官网络节点可作为可验证干预靶点？"
+      ],
+      "data_needs": [
+        "human tissue",
+        "animal experiment",
+        "omics"
+      ],
+      "score_components": {
+        "paradigm_novelty": 100,
+        "musculoskeletal_gap": 92,
+        "clinical_significance": 85,
+        "data_feasibility": 64,
+        "mechanistic_depth": 56,
+        "competition_urgency": 100
+      },
+      "score_reasons": {
+        "paradigm_novelty": "识别到 4 个范式信号：single-cell, longitudinal, atlas, resource。",
+        "musculoskeletal_gap": "骨/肌直接命中较少，迁移空间较大。",
+        "clinical_significance": "临床相关线索 5 个。",
+        "data_feasibility": "可获得数据/技术线索 2 个。",
+        "mechanistic_depth": "机制或因果线索 2 个。",
+        "competition_urgency": "当前二次检索返回 5 条潜在竞争记录。"
+      }
+    },
     {
       "id": 1994,
       "source": "medrxiv",
@@ -1409,6 +1522,124 @@
         "clinical_significance": "临床相关线索 8 个。",
         "data_feasibility": "可获得数据/技术线索 2 个。",
         "mechanistic_depth": "机制或因果线索 2 个。",
+        "competition_urgency": "当前二次检索返回 5 条潜在竞争记录。"
+      }
+    },
+    {
+      "id": 2379,
+      "source": "biorxiv",
+      "title": "IL-32 is a stress-responsive node locked in a noncanonical NF-κB inflammatory loop during MASLD to HCC transition",
+      "title_key": "il32isastressresponsivenodelockedinanoncanonicalnfbinflammatoryloopduringmasldtohcctransition",
+      "abstract": "Background: Interleukin-32 (IL-32) presents a long-standing paradox in liver disease, with markedly elevated expression in hepatocellular carcinoma (HCC), but a protective role against hepatic steatosis. The absence of a canonical receptor or defined secretory pathway has obscured its biological function. This study aimed to resolve this paradox by delineating the regulatory mechanisms that govern IL-32 activity during hepatocarcinogenesis. Methods: We analyzed two in-house prospective cohorts, including a MASLD cohort and a MASLD-associated HCC cohort, integrating matched transcriptomic and metabolomic data. Targeted lipidomics and multi-omics analyses were combined with single-cell and spatial transcriptomics. Key findings were validated using functional assays and gene perturbation models. Results: We identified a disease stage-specific transcriptional switch in which noncanonical NF-{kappa}B signaling (NFKB2/RELB) replaces canonical NF-{kappa}B as the primary activator of IL-32, forming an auto-amplifying inflammatory loop. This switch is enabled by FOXO1, which acts as a pioneer factor to maintain chromatin accessibility at IL32 and NFKB loci. Functionally, IL-32 is coupled to lipid metabolism through DGAT2; however, this axis becomes uncoupled in HCC, where DGAT2 loss rewires NF-{kappa}B/ERK signaling without recapitulating global metabolic remodeling, thereby sensitizing cells to inflammatory activation. Conclusions: This study resolves the functional paradox of IL-32 by revealing a multi-layered regulatory network that reprograms its activity during liver disease progression, defining IL-32 as a context-dependent integrator of metabolic and inflammatory signaling, whose regulatory network is rewired during hepatocarcinogenesis to promote a sustained pro-inflammatory state.",
+      "journal": "biorxiv",
+      "published_date": "2026-12-03",
+      "doi": "10.64898/2026.07.21.739717",
+      "pmid": null,
+      "url": "https://www.biorxiv.org/content/10.64898/2026.07.21.739717",
+      "publication_status": "preprint",
+      "authors_json": "[\"Zhao, L. N.\", \"Kaldis, P.\", \"Andersen, J.\"]",
+      "raw_json": "{\"category\": \"cancer biology\", \"published_doi\": \"NA\"}",
+      "first_seen_at": "2026-12-06T03:17:07+00:00",
+      "last_seen_at": "2026-12-06T03:17:07+00:00",
+      "article_id": 2379,
+      "track": "B",
+      "summary_json": "[\"这项研究聚焦“IL-32 is a stress-responsive node locked in a noncanonical NF-κB inflammatory loop during MASLD to HCC transition”，核心对象来自 biorxiv。\", \"作者主要使用了空间转录组、单细胞分析、扰动实验来回答研究问题。 摘要证据：Background: Interleukin-32 (IL-32) presents a long-standing paradox in liver disease, with markedly elevated expression in hepatocellular carcinoma (H\", \"对肌骨研究者而言，价值不只在结论本身，更在于其研究设计、数据组合或分析范式能否被迁移。 摘要补充：The absence of a canonical receptor or defined secretory pathway has obscured its biological function.\"]",
+      "new_paradigm": "可迁移的新范式是：空间转录组、单细胞分析、扰动实验。重点应验证它是否改变了问题定义、测量尺度或因果识别能力。",
+      "why_now": "高通量分子测量与组织分辨率提高；大样本纵向队列和可复用数据资源出现。",
+      "musculoskeletal_link": "可把同一范式迁移到骨重塑、肌少症、骨折风险及骨—肌跨器官网络，并用DXA/CT或组织组学做外部验证。",
+      "secondary_queries_json": "[\"(\\\"spatial transcriptomics\\\" OR \\\"single-cell\\\" OR \\\"perturbation\\\") AND (bone)\", \"(\\\"spatial transcriptomics\\\" OR \\\"single-cell\\\" OR \\\"perturbation\\\") AND (osteoporosis)\", \"(\\\"spatial transcriptomics\\\" OR \\\"single-cell\\\" OR \\\"perturbation\\\") AND (muscle)\", \"(\\\"spatial transcriptomics\\\" OR \\\"single-cell\\\" OR \\\"perturbation\\\") AND (sarcopenia)\", \"(\\\"spatial transcriptomics\\\" OR \\\"single-cell\\\" OR \\\"perturbation\\\") AND (fracture)\"]",
+      "competition_json": "[{\"title\": \"Spatial transcriptomics reveals early and progressive molecular changes in late-onset Pompe disease muscle.\", \"journal\": \"Acta neuropathologica communications\", \"date\": \"2026-09-16\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/43140144/\", \"pmid\": \"43140144\"}, {\"title\": \"Context-Dependent Roles of Selected PTPN Phosphatases in Cardiovascular Disease.\", \"journal\": \"Pharmacological research\", \"date\": \"2026-12-04\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/43139301/\", \"pmid\": \"43139301\"}, {\"title\": \"Pyroptosis in Skeletal Muscle Disorders: Molecular Mechanisms and Therapeutic Prospects - From Inflammatory Imbalance to Precision Regulation.\", \"journal\": \"Pharmacological research\", \"date\": \"2026-12-04\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/43139300/\", \"pmid\": \"43139300\"}, {\"title\": \"HSPD1-mediated mitochondrial oxidative phosphorylation and redox reprogramming support metastatic progression in lung adenocarcinoma.\", \"journal\": \"Free radical biology & medicine\", \"date\": \"2026-12-04\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/43139110/\", \"pmid\": \"43139110\"}, {\"title\": \"Neuromechanical deficits during single‑limb support under perturbed descent conditions in inclusion body myositis, older adults, and young adults.\", \"journal\": \"PloS one\", \"date\": \"2026\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/43138219/\", \"pmid\": \"43138219\"}]",
+      "unresolved_json": "[\"核心信号在独立人群、不同年龄与性别中是否稳定？\", \"观察到的关联能否通过纵向、扰动或遗传工具支持因果解释？\", \"该方法相对现有临床指标是否带来可量化的增益？\"]",
+      "transfer_questions_json": "[\"能否用同一分析框架建立骨—肌联合衰老轨迹，并预测骨折或功能下降？\", \"能否在DXA/CT、临床表型与组织组学之间建立可解释的多模态模型？\", \"哪些细胞、分泌因子或器官网络节点可作为可验证干预靶点？\"]",
+      "data_needs_json": "[\"human tissue\", \"animal experiment\", \"omics\"]",
+      "novelty_status": "Directly studied",
+      "score_total": 80,
+      "score_components_json": "{\"paradigm_novelty\": 89, \"musculoskeletal_gap\": 92, \"clinical_significance\": 45, \"data_feasibility\": 64, \"mechanistic_depth\": 92, \"competition_urgency\": 100}",
+      "score_reasons_json": "{\"paradigm_novelty\": \"识别到 3 个范式信号：single-cell, spatial, perturbation。\", \"musculoskeletal_gap\": \"骨/肌直接命中较少，迁移空间较大。\", \"clinical_significance\": \"临床相关线索 1 个。\", \"data_feasibility\": \"可获得数据/技术线索 2 个。\", \"mechanistic_depth\": \"机制或因果线索 5 个。\", \"competition_urgency\": \"当前二次检索返回 5 条潜在竞争记录。\"}",
+      "generated_at": "2026-12-06T03:17:07+00:00",
+      "authors": [
+        "Zhao, L. N.",
+        "Kaldis, P.",
+        "Andersen, J."
+      ],
+      "summary_zh": [
+        "这项研究聚焦“IL-32 is a stress-responsive node locked in a noncanonical NF-κB inflammatory loop during MASLD to HCC transition”，核心对象来自 biorxiv。",
+        "作者主要使用了空间转录组、单细胞分析、扰动实验来回答研究问题。 摘要证据：Background: Interleukin-32 (IL-32) presents a long-standing paradox in liver disease, with markedly elevated expression in hepatocellular carcinoma (H",
+        "对肌骨研究者而言，价值不只在结论本身，更在于其研究设计、数据组合或分析范式能否被迁移。 摘要补充：The absence of a canonical receptor or defined secretory pathway has obscured its biological function."
+      ],
+      "secondary_queries": [
+        "(\"spatial transcriptomics\" OR \"single-cell\" OR \"perturbation\") AND (bone)",
+        "(\"spatial transcriptomics\" OR \"single-cell\" OR \"perturbation\") AND (osteoporosis)",
+        "(\"spatial transcriptomics\" OR \"single-cell\" OR \"perturbation\") AND (muscle)",
+        "(\"spatial transcriptomics\" OR \"single-cell\" OR \"perturbation\") AND (sarcopenia)",
+        "(\"spatial transcriptomics\" OR \"single-cell\" OR \"perturbation\") AND (fracture)"
+      ],
+      "competition": [
+        {
+          "title": "Spatial transcriptomics reveals early and progressive molecular changes in late-onset Pompe disease muscle.",
+          "journal": "Acta neuropathologica communications",
+          "date": "2026-09-16",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43140144/",
+          "pmid": "43140144"
+        },
+        {
+          "title": "Context-Dependent Roles of Selected PTPN Phosphatases in Cardiovascular Disease.",
+          "journal": "Pharmacological research",
+          "date": "2026-12-04",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43139301/",
+          "pmid": "43139301"
+        },
+        {
+          "title": "Pyroptosis in Skeletal Muscle Disorders: Molecular Mechanisms and Therapeutic Prospects - From Inflammatory Imbalance to Precision Regulation.",
+          "journal": "Pharmacological research",
+          "date": "2026-12-04",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43139300/",
+          "pmid": "43139300"
+        },
+        {
+          "title": "HSPD1-mediated mitochondrial oxidative phosphorylation and redox reprogramming support metastatic progression in lung adenocarcinoma.",
+          "journal": "Free radical biology & medicine",
+          "date": "2026-12-04",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43139110/",
+          "pmid": "43139110"
+        },
+        {
+          "title": "Neuromechanical deficits during single‑limb support under perturbed descent conditions in inclusion body myositis, older adults, and young adults.",
+          "journal": "PloS one",
+          "date": "2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/43138219/",
+          "pmid": "43138219"
+        }
+      ],
+      "unresolved_questions": [
+        "核心信号在独立人群、不同年龄与性别中是否稳定？",
+        "观察到的关联能否通过纵向、扰动或遗传工具支持因果解释？",
+        "该方法相对现有临床指标是否带来可量化的增益？"
+      ],
+      "transfer_questions": [
+        "能否用同一分析框架建立骨—肌联合衰老轨迹，并预测骨折或功能下降？",
+        "能否在DXA/CT、临床表型与组织组学之间建立可解释的多模态模型？",
+        "哪些细胞、分泌因子或器官网络节点可作为可验证干预靶点？"
+      ],
+      "data_needs": [
+        "human tissue",
+        "animal experiment",
+        "omics"
+      ],
+      "score_components": {
+        "paradigm_novelty": 89,
+        "musculoskeletal_gap": 92,
+        "clinical_significance": 45,
+        "data_feasibility": 64,
+        "mechanistic_depth": 92,
+        "competition_urgency": 100
+      },
+      "score_reasons": {
+        "paradigm_novelty": "识别到 3 个范式信号：single-cell, spatial, perturbation。",
+        "musculoskeletal_gap": "骨/肌直接命中较少，迁移空间较大。",
+        "clinical_significance": "临床相关线索 1 个。",
+        "data_feasibility": "可获得数据/技术线索 2 个。",
+        "mechanistic_depth": "机制或因果线索 5 个。",
         "competition_urgency": "当前二次检索返回 5 条潜在竞争记录。"
       }
     },
@@ -1685,123 +1916,6 @@
       }
     },
     {
-      "id": 1529,
-      "source": "medrxiv",
-      "title": "Functional Heritability Partitioning, Multi-Tissue Transcriptomic Colocalization, and Pharmacogenomic Target Deconvolution Across 127 Alzheimer's Disease Susceptibility Loci",
-      "title_key": "functionalheritabilitypartitioningmultitissuetranscriptomiccolocalizationandpharmacogenomictargetdeconvolutionacross127alzheimersdiseasesusceptibilityloci",
-      "abstract": "Background: The landmark genome-wide association meta-analysis of Alzheimer's disease (AD) and AD-by-proxy across N = 2,815,127 individuals (Uffelmann et al., Nature, 2026) expanded the known susceptibility landscape to 127 independent genomic risk loci (160 association signals) and established an autosomal common-variant SNP heritability of h2_SNP = 16.0% on the liability scale. Translating these 127 static statistical signals into pathway-stratified clinical trials requires resolving three quantitative gaps: how the non-APOE polygenic architecture partitions across distinct cellular programs, which effector genes operate via cortical parenchymal versus peripheral myeloid gene expression, and which targets possess nanomolar human bioactivity suitable for genetically stratified trials. Methods: Operating entirely on individual-genotype-free summary statistics structured along a previously established tridimensional diagnostic framework (Axis 1: Etiology and Genetic Architecture; Axis 2: Molecular Pathophysiology and Biomarker Programs; Axis 3: Neuroanatomical-Cognitive Topography; Menendez-Gonzalez, Alzheimers Dement, 2025), we ingested the complete NHGRI-EBI GWAS Catalog build GCST90695466 (8,159,496 autosomal and 160,704 X-chromosome variants). First, we performed functional heritability partitioning via stratified excess chi-square inflation and additive genetic variance (sum 2pq*beta^2) across +/-50 kb cis-regulatory windows of 50 fine-mapped effector genes organized into five mechanistic Axis 2 programs (MICROGLIAL_IMMUNE, PROTEOPATHY_AUTOPHAGY, ENDOCYTIC_VESICULAR, SYNAPTIC_CALCIUM, and MITOCHONDRIAL_OXIDATIVE). Second, we conducted Summary-data-based Mendelian Randomization (SMR) and Approximate Bayes Factor colocalization (PP.H4) across 54 human tissues in GTEx v10 (4,415 matched cis-eQTLs) alongside Open Targets v4 SuSiE fine-mapped credible sets spanning ROS/MAP dorsolateral prefrontal cortex (DLPFC), BrainSeq, primary human monocytes, and UK Biobank Pharma Proteomics Project (UKB-PPP) plasma pQTLs. Third, we queried EMBL-EBI ChEMBL v34 across 2,785 human bioactivity assays (IC50, Ki, Kd, EC50) and Open Targets tractability matrices to construct an empirical pharmacogenomic target atlas. Results: Across 8,159,496 autosomal variants, the genome-wide mean test statistic was chi2_GW = 1.5099. Outside the APOE/TOMM40 super-locus (max chi2 = 3,267.15; 2pq*beta^2 = 0.0882, accounting for 74.82% of top-locus additive variance), 89,589 cis-regulatory SNPs across 48 non-APOE effector genes exhibited a 12.88-fold heritability enrichment over the autosomal background. Normalized across the 16.0% polygenic liability scale, non-APOE functional heritability concentrated in MICROGLIAL_IMMUNE (39.22% share; h2_SNP = 6.28%; 13.02x enrichment; mean chi2 = 7.64) and PROTEOPATHY_AUTOPHAGY (36.34% share; h2_SNP = 5.81%; 14.98x enrichment; mean chi2 = 8.64), followed by ENDOCYTIC_VESICULAR (16.71% share; h2_SNP = 2.67%; 12.69x enrichment; mean chi2 = 7.47), SYNAPTIC_CALCIUM (5.40% share; h2_SNP = 0.86%; 10.05x enrichment; mean chi2 = 6.13), and MITOCHONDRIAL_OXIDATIVE (2.33% share; h2_SNP = 0.37%; 5.24x enrichment; mean chi2 = 3.67). Multi-tissue SMR and colocalization resolved a striking divergence between Axis 3 cortical parenchyma and myeloid compartments: QPCT (rs2300880; Z_SMR = -4.62, p_SMR = 3.93e-6, PP.H4_cis = 0.919, PP.H4_local = 0.994 in Brain_Cortex; PP.H4_local = 0.979 in Brain_Frontal_Cortex_BA9) and AXL (rs12979764; p_SMR = 2.13e-4, PP.H4_cis = 0.902, PP.H4_local = 0.924 in Brain_Cortex) colocalized directly within human cerebral cortex and ROS/MAP DLPFC. Conversely, canonical myeloid and endocytic drivers (BIN1, CD33, TREM2, INPP5D, SYK) exhibited near-zero bulk cortical eQTL colocalization (PP.H4_cis <= 0.025 in Brain_Cortex) despite high SuSiE Locus-to-Gene scores (L2G = 0.875-0.968) and robust colocalization in primary monocytes and spleen (INPP5D PP.H4_local = 0.992; BIN1 PP.H4_local = 0.999). ChEMBL v34 bioactivity profiling confirmed low-nanomolar human target potency for clinical-stage compounds across all five programs, including isradipine (2.0 nM) and nilvadipine (19.0 nM) for CACNA1S, omaveloxolone (2.2 nM) for KEAP1, fostamatinib/R406 (41.0 nM) for SYK, and varoglutamstat/PQ912 (61.0 nM) for QPCT. Conclusion: Over three-quarters (75.56%) of the non-APOE common-variant heritability of Alzheimer's disease resides within microglial immune surveillance and proteopathic clearance networks. If prospectively validated in genotype-stratified clinical cohorts, these empirical summary-statistics findings suggest that therapeutic efficacy in sporadic AD may depend on matching pathway-selective drugs to a patient's individual Functional Pathway Burden Score rather than administering uniform monotherapies to genetically unstratified populations.",
-      "journal": "medrxiv",
-      "published_date": "2026-11-04",
-      "doi": "10.64898/2026.11.04.26366951",
-      "pmid": null,
-      "url": "https://www.medrxiv.org/content/10.64898/2026.11.04.26366951",
-      "publication_status": "preprint",
-      "authors_json": "[\"Menendez-Gonzalez, M.\"]",
-      "raw_json": "{\"category\": \"neurology\", \"published_doi\": \"NA\"}",
-      "first_seen_at": "2026-11-07T01:57:42+00:00",
-      "last_seen_at": "2026-11-07T01:57:42+00:00",
-      "article_id": 1529,
-      "track": "B",
-      "summary_json": "[\"这项研究聚焦“Functional Heritability Partitioning, Multi-Tissue Transcriptomic Colocalization, and Pharmacogenomic Target Deconvolution Across 127 Alzheimer's Disease Susceptibility Loci”，核心对象来自 medrxiv。\", \"作者主要使用了蛋白质组学、图谱/资源来回答研究问题。 摘要证据：Background: The landmark genome-wide association meta-analysis of Alzheimer's disease (AD) and AD-by-proxy across N = 2,815,127 individuals (Uffelmann\", \"对肌骨研究者而言，价值不只在结论本身，更在于其研究设计、数据组合或分析范式能否被迁移。 摘要补充：Translating these 127 static statistical signals into pathway-stratified clinical trials requires resolving three quanti\"]",
-      "new_paradigm": "可迁移的新范式是：蛋白质组学、图谱/资源。重点应验证它是否改变了问题定义、测量尺度或因果识别能力。",
-      "why_now": "高通量分子测量与组织分辨率提高；大样本纵向队列和可复用数据资源出现。",
-      "musculoskeletal_link": "可把同一范式迁移到骨重塑、肌少症、骨折风险及骨—肌跨器官网络，并用DXA/CT或组织组学做外部验证。",
-      "secondary_queries_json": "[\"(\\\"proteomics\\\" OR \\\"atlas\\\") AND (bone)\", \"(\\\"proteomics\\\" OR \\\"atlas\\\") AND (osteoporosis)\", \"(\\\"proteomics\\\" OR \\\"atlas\\\") AND (muscle)\", \"(\\\"proteomics\\\" OR \\\"atlas\\\") AND (sarcopenia)\", \"(\\\"proteomics\\\" OR \\\"atlas\\\") AND (fracture)\"]",
-      "competition_json": "[{\"title\": \"Brain Region-Specific Peptide and Proteomic Signatures Inform Alzheimer's Disease Biomarker Panels.\", \"journal\": \"Journal of proteome research\", \"date\": \"2026-11-06\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/42992893/\", \"pmid\": \"42992893\"}, {\"title\": \"Transcriptomics-Coupled Proteomics Identifies CD36 as a Potential Radiation-Responsive Biomarker in Macrophages.\", \"journal\": \"Journal of proteome research\", \"date\": \"2026-11-06\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/42992867/\", \"pmid\": \"42992867\"}, {\"title\": \"Motor Neurons in the Prothoracic Ganglion of the Praying Mantis, Tenodera sinensis.\", \"journal\": \"The Journal of comparative neurology\", \"date\": \"2026-11\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/42992466/\", \"pmid\": \"42992466\"}, {\"title\": \"Integrated transcriptomic and proteomic analyses of the mechanisms of Citrobacter freundii-induced ''water bubble disease'' in Macrobrachium rosenbergii.\", \"journal\": \"Frontiers in immunology\", \"date\": \"2026\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/42991287/\", \"pmid\": \"42991287\"}, {\"title\": \"Hypoxia-stimulated breast cancer-associated fibroblasts activation regulates glucose metabolism and facilitates progression of breast cancer.\", \"journal\": \"Translational breast cancer research : a journal focusing on translational research in breast cancer\", \"date\": \"2026\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/42991021/\", \"pmid\": \"42991021\"}]",
-      "unresolved_json": "[\"核心信号在独立人群、不同年龄与性别中是否稳定？\", \"观察到的关联能否通过纵向、扰动或遗传工具支持因果解释？\", \"该方法相对现有临床指标是否带来可量化的增益？\"]",
-      "transfer_questions_json": "[\"能否用同一分析框架建立骨—肌联合衰老轨迹，并预测骨折或功能下降？\", \"能否在DXA/CT、临床表型与组织组学之间建立可解释的多模态模型？\", \"哪些细胞、分泌因子或器官网络节点可作为可验证干预靶点？\"]",
-      "data_needs_json": "[\"UK Biobank\", \"human tissue\", \"animal experiment\", \"omics\"]",
-      "novelty_status": "Adjacent studies exist",
-      "score_total": 79,
-      "score_components_json": "{\"paradigm_novelty\": 63, \"musculoskeletal_gap\": 92, \"clinical_significance\": 85, \"data_feasibility\": 97, \"mechanistic_depth\": 44, \"competition_urgency\": 100}",
-      "score_reasons_json": "{\"paradigm_novelty\": \"识别到 1 个范式信号：atlas。\", \"musculoskeletal_gap\": \"骨/肌直接命中较少，迁移空间较大。\", \"clinical_significance\": \"临床相关线索 5 个。\", \"data_feasibility\": \"可获得数据/技术线索 5 个。\", \"mechanistic_depth\": \"机制或因果线索 1 个。\", \"competition_urgency\": \"当前二次检索返回 5 条潜在竞争记录。\"}",
-      "generated_at": "2026-11-07T01:57:43+00:00",
-      "authors": [
-        "Menendez-Gonzalez, M."
-      ],
-      "summary_zh": [
-        "这项研究聚焦“Functional Heritability Partitioning, Multi-Tissue Transcriptomic Colocalization, and Pharmacogenomic Target Deconvolution Across 127 Alzheimer's Disease Susceptibility Loci”，核心对象来自 medrxiv。",
-        "作者主要使用了蛋白质组学、图谱/资源来回答研究问题。 摘要证据：Background: The landmark genome-wide association meta-analysis of Alzheimer's disease (AD) and AD-by-proxy across N = 2,815,127 individuals (Uffelmann",
-        "对肌骨研究者而言，价值不只在结论本身，更在于其研究设计、数据组合或分析范式能否被迁移。 摘要补充：Translating these 127 static statistical signals into pathway-stratified clinical trials requires resolving three quanti"
-      ],
-      "secondary_queries": [
-        "(\"proteomics\" OR \"atlas\") AND (bone)",
-        "(\"proteomics\" OR \"atlas\") AND (osteoporosis)",
-        "(\"proteomics\" OR \"atlas\") AND (muscle)",
-        "(\"proteomics\" OR \"atlas\") AND (sarcopenia)",
-        "(\"proteomics\" OR \"atlas\") AND (fracture)"
-      ],
-      "competition": [
-        {
-          "title": "Brain Region-Specific Peptide and Proteomic Signatures Inform Alzheimer's Disease Biomarker Panels.",
-          "journal": "Journal of proteome research",
-          "date": "2026-11-06",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/42992893/",
-          "pmid": "42992893"
-        },
-        {
-          "title": "Transcriptomics-Coupled Proteomics Identifies CD36 as a Potential Radiation-Responsive Biomarker in Macrophages.",
-          "journal": "Journal of proteome research",
-          "date": "2026-11-06",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/42992867/",
-          "pmid": "42992867"
-        },
-        {
-          "title": "Motor Neurons in the Prothoracic Ganglion of the Praying Mantis, Tenodera sinensis.",
-          "journal": "The Journal of comparative neurology",
-          "date": "2026-11",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/42992466/",
-          "pmid": "42992466"
-        },
-        {
-          "title": "Integrated transcriptomic and proteomic analyses of the mechanisms of Citrobacter freundii-induced ''water bubble disease'' in Macrobrachium rosenbergii.",
-          "journal": "Frontiers in immunology",
-          "date": "2026",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/42991287/",
-          "pmid": "42991287"
-        },
-        {
-          "title": "Hypoxia-stimulated breast cancer-associated fibroblasts activation regulates glucose metabolism and facilitates progression of breast cancer.",
-          "journal": "Translational breast cancer research : a journal focusing on translational research in breast cancer",
-          "date": "2026",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/42991021/",
-          "pmid": "42991021"
-        }
-      ],
-      "unresolved_questions": [
-        "核心信号在独立人群、不同年龄与性别中是否稳定？",
-        "观察到的关联能否通过纵向、扰动或遗传工具支持因果解释？",
-        "该方法相对现有临床指标是否带来可量化的增益？"
-      ],
-      "transfer_questions": [
-        "能否用同一分析框架建立骨—肌联合衰老轨迹，并预测骨折或功能下降？",
-        "能否在DXA/CT、临床表型与组织组学之间建立可解释的多模态模型？",
-        "哪些细胞、分泌因子或器官网络节点可作为可验证干预靶点？"
-      ],
-      "data_needs": [
-        "UK Biobank",
-        "human tissue",
-        "animal experiment",
-        "omics"
-      ],
-      "score_components": {
-        "paradigm_novelty": 63,
-        "musculoskeletal_gap": 92,
-        "clinical_significance": 85,
-        "data_feasibility": 97,
-        "mechanistic_depth": 44,
-        "competition_urgency": 100
-      },
-      "score_reasons": {
-        "paradigm_novelty": "识别到 1 个范式信号：atlas。",
-        "musculoskeletal_gap": "骨/肌直接命中较少，迁移空间较大。",
-        "clinical_significance": "临床相关线索 5 个。",
-        "data_feasibility": "可获得数据/技术线索 5 个。",
-        "mechanistic_depth": "机制或因果线索 1 个。",
-        "competition_urgency": "当前二次检索返回 5 条潜在竞争记录。"
-      }
-    },
-    {
       "id": 2151,
       "source": "medrxiv",
       "title": "Plausibly Causal Plasma Proteins in Psychiatric Disorders: A Proteogenomic Appraisal",
@@ -1927,130 +2041,6 @@
         "clinical_significance": "临床相关线索 3 个。",
         "data_feasibility": "可获得数据/技术线索 5 个。",
         "mechanistic_depth": "机制或因果线索 2 个。",
-        "competition_urgency": "当前二次检索返回 5 条潜在竞争记录。"
-      }
-    },
-    {
-      "id": 2104,
-      "source": "biorxiv",
-      "title": "Real-world longitudinal multi-omics separates weight-loss-associated responses to incretin agonists from a broader response not dependent on weight loss",
-      "title_key": "realworldlongitudinalmultiomicsseparatesweightlossassociatedresponsestoincretinagonistsfromabroaderresponsenotdependentonweightloss",
-      "abstract": "The benefits of incretin agonists, including glucagon-like peptide-1 receptor agonists and dual GIP/GLP-1 receptor agonists, are largely attributed to glycemic control and weight loss, as these therapies enhance insulin secretion, suppress glucagon release and delay gastric emptying to produce satiety. Yet treatment is also associated with lower risk of cardiometabolic, renal and other chronic diseases. Whether these broader benefits depend on weight loss itself or reflect direct effects of treatment on physiology remains unclear, as does the basis of the marked variation in how patients respond. Resolving these questions has been difficult because weight loss and drug effects occur together, and because molecular studies of treated patients have been limited in scope. Here we profiled paired plasma samples collected before and after treatment from 165 individuals drawn from DynamiQ, a biorepository that links plasma samples to longitudinal clinical records, combining mass spectrometry-based proteomics, a targeted inflammation proteomics panel (NULISAseq) and non-targeted metabolomics to capture metabolic function, inflammation and markers of chronic disease. Treatment was associated with broad remodeling of the plasma proteome and metabolome, but the extent to which this remodeling depended on weight loss differed across the molecular layers. The metabolome carried a lipid signature that scaled with the weight lost, whereas proteomic and inflammation-panel changes largely did not depend on weight loss. Among these changes, treatment was associated with lower circulating mitochondrial oxidative proteins and cardiolipins, consistent with relief of lipid-driven metabolic stress, and with a shift of the inflammation panel toward a less inflamed state. A metabolic aging clock showed that age acceleration decreased by a mean of 2.96 years after treatment (95% confidence interval -4.95 to -0.98; P = 3.7 x 10-3), a change that did not depend on weight loss or on the interval between samples, with the largest reductions in participants starting from the highest age acceleration, most of whom had diabetes. Treatment-associated features overlapped with features associated with cardiometabolic, renal and hepatic disease. Before treatment, higher systemic inflammation, reflecting chronic tissue stress and repair, was associated with less subsequent weight loss. Together, these findings indicate that incretin agonist treatment is associated with lower markers of metabolic and inflammatory stress and with a younger metabolic age, changes that do not depend on weight loss, identify baseline inflammation as an axis of heterogeneity in treatment response, and suggest that biorepositories linking longitudinal multi-omic profiling to clinical records can relate drug pharmacodynamics to disease risk and to variation in patient response.",
-      "journal": "biorxiv",
-      "published_date": "2026-11-24",
-      "doi": "10.64898/2026.11.13.766211",
-      "pmid": null,
-      "url": "https://www.biorxiv.org/content/10.64898/2026.11.13.766211",
-      "publication_status": "preprint",
-      "authors_json": "[\"Long, T.\", \"Large, A.\", \"Gallagher, K.\", \"Justice, J. L.\", \"Dao, K.\", \"Park, S.\", \"Usuka, J.\", \"Watrous, J.\", \"Jain, M.\"]",
-      "raw_json": "{\"category\": \"systems biology\", \"published_doi\": \"NA\"}",
-      "first_seen_at": "2026-11-27T04:17:36+00:00",
-      "last_seen_at": "2026-11-27T04:17:36+00:00",
-      "article_id": 2104,
-      "track": "B",
-      "summary_json": "[\"这项研究聚焦“Real-world longitudinal multi-omics separates weight-loss-associated responses to incretin agonists from a broader response not dependent on weight loss”，核心对象来自 biorxiv。\", \"作者主要使用了蛋白质组学、代谢组学、纵向轨迹来回答研究问题。 摘要证据：The benefits of incretin agonists, including glucagon-like peptide-1 receptor agonists and dual GIP/GLP-1 receptor agonists, are largely attributed to\", \"对肌骨研究者而言，价值不只在结论本身，更在于其研究设计、数据组合或分析范式能否被迁移。 摘要补充：Yet treatment is also associated with lower risk of cardiometabolic, renal and other chronic diseases.\"]",
-      "new_paradigm": "可迁移的新范式是：蛋白质组学、代谢组学、纵向轨迹、衰老时钟。重点应验证它是否改变了问题定义、测量尺度或因果识别能力。",
-      "why_now": "高通量分子测量与组织分辨率提高；大样本纵向队列和可复用数据资源出现。",
-      "musculoskeletal_link": "可把同一范式迁移到骨重塑、肌少症、骨折风险及骨—肌跨器官网络，并用DXA/CT或组织组学做外部验证。",
-      "secondary_queries_json": "[\"(\\\"proteomics\\\" OR \\\"metabolomics\\\" OR \\\"longitudinal\\\") AND (bone)\", \"(\\\"proteomics\\\" OR \\\"metabolomics\\\" OR \\\"longitudinal\\\") AND (osteoporosis)\", \"(\\\"proteomics\\\" OR \\\"metabolomics\\\" OR \\\"longitudinal\\\") AND (muscle)\", \"(\\\"proteomics\\\" OR \\\"metabolomics\\\" OR \\\"longitudinal\\\") AND (sarcopenia)\", \"(\\\"proteomics\\\" OR \\\"metabolomics\\\" OR \\\"longitudinal\\\") AND (fracture)\"]",
-      "competition_json": "[{\"title\": \"Initial Findings on the Physiological Effects of Flotation Restricted Environmental Stimulation Therapy on Muscle Oxygenation and Heart Rate Variability in University-Aged Concussed and Healthy Athletes.\", \"journal\": \"Perceptual and motor skills\", \"date\": \"2026-11-26\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/43097705/\", \"pmid\": \"43097705\"}, {\"title\": \"Deletion of Murine Endothelial Bag3 Alters the Cellular Proteome among Organs of Origin.\", \"journal\": \"Journal of vascular research\", \"date\": \"2026-11-26\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/43097513/\", \"pmid\": \"43097513\"}, {\"title\": \"Beyond adipose tissue: skeletal muscle alterations in lipodystrophy.\", \"journal\": \"Endocrine\", \"date\": \"2026-11-26\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/43097312/\", \"pmid\": \"43097312\"}, {\"title\": \"Effects of Milk or Yogurt Supplementation on Bone Health, Body Composition, and Gut Microbiota in Canadian Young Adults: Protocol for a Three-Arm Parallel-Group Randomized Controlled Trial.\", \"journal\": \"JMIR research protocols\", \"date\": \"2026-11-25\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/43096777/\", \"pmid\": \"43096777\"}, {\"title\": \"Functional heterogeneity of adipose-derived extracellular vesicles in obesity and related metabolic diseases.\", \"journal\": \"Adipocyte\", \"date\": \"2026-12\", \"url\": \"https://pubmed.ncbi.nlm.nih.gov/43096774/\", \"pmid\": \"43096774\"}]",
-      "unresolved_json": "[\"核心信号在独立人群、不同年龄与性别中是否稳定？\", \"观察到的关联能否通过纵向、扰动或遗传工具支持因果解释？\", \"该方法相对现有临床指标是否带来可量化的增益？\"]",
-      "transfer_questions_json": "[\"能否用同一分析框架建立骨—肌联合衰老轨迹，并预测骨折或功能下降？\", \"能否在DXA/CT、临床表型与组织组学之间建立可解释的多模态模型？\", \"哪些细胞、分泌因子或器官网络节点可作为可验证干预靶点？\"]",
-      "data_needs_json": "[\"human tissue\", \"animal experiment\", \"omics\"]",
-      "novelty_status": "Directly studied",
-      "score_total": 77,
-      "score_components_json": "{\"paradigm_novelty\": 76, \"musculoskeletal_gap\": 92, \"clinical_significance\": 75, \"data_feasibility\": 75, \"mechanistic_depth\": 44, \"competition_urgency\": 100}",
-      "score_reasons_json": "{\"paradigm_novelty\": \"识别到 2 个范式信号：longitudinal, clock。\", \"musculoskeletal_gap\": \"骨/肌直接命中较少，迁移空间较大。\", \"clinical_significance\": \"临床相关线索 4 个。\", \"data_feasibility\": \"可获得数据/技术线索 3 个。\", \"mechanistic_depth\": \"机制或因果线索 1 个。\", \"competition_urgency\": \"当前二次检索返回 5 条潜在竞争记录。\"}",
-      "generated_at": "2026-11-27T04:17:37+00:00",
-      "authors": [
-        "Long, T.",
-        "Large, A.",
-        "Gallagher, K.",
-        "Justice, J. L.",
-        "Dao, K.",
-        "Park, S.",
-        "Usuka, J.",
-        "Watrous, J.",
-        "Jain, M."
-      ],
-      "summary_zh": [
-        "这项研究聚焦“Real-world longitudinal multi-omics separates weight-loss-associated responses to incretin agonists from a broader response not dependent on weight loss”，核心对象来自 biorxiv。",
-        "作者主要使用了蛋白质组学、代谢组学、纵向轨迹来回答研究问题。 摘要证据：The benefits of incretin agonists, including glucagon-like peptide-1 receptor agonists and dual GIP/GLP-1 receptor agonists, are largely attributed to",
-        "对肌骨研究者而言，价值不只在结论本身，更在于其研究设计、数据组合或分析范式能否被迁移。 摘要补充：Yet treatment is also associated with lower risk of cardiometabolic, renal and other chronic diseases."
-      ],
-      "secondary_queries": [
-        "(\"proteomics\" OR \"metabolomics\" OR \"longitudinal\") AND (bone)",
-        "(\"proteomics\" OR \"metabolomics\" OR \"longitudinal\") AND (osteoporosis)",
-        "(\"proteomics\" OR \"metabolomics\" OR \"longitudinal\") AND (muscle)",
-        "(\"proteomics\" OR \"metabolomics\" OR \"longitudinal\") AND (sarcopenia)",
-        "(\"proteomics\" OR \"metabolomics\" OR \"longitudinal\") AND (fracture)"
-      ],
-      "competition": [
-        {
-          "title": "Initial Findings on the Physiological Effects of Flotation Restricted Environmental Stimulation Therapy on Muscle Oxygenation and Heart Rate Variability in University-Aged Concussed and Healthy Athletes.",
-          "journal": "Perceptual and motor skills",
-          "date": "2026-11-26",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43097705/",
-          "pmid": "43097705"
-        },
-        {
-          "title": "Deletion of Murine Endothelial Bag3 Alters the Cellular Proteome among Organs of Origin.",
-          "journal": "Journal of vascular research",
-          "date": "2026-11-26",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43097513/",
-          "pmid": "43097513"
-        },
-        {
-          "title": "Beyond adipose tissue: skeletal muscle alterations in lipodystrophy.",
-          "journal": "Endocrine",
-          "date": "2026-11-26",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43097312/",
-          "pmid": "43097312"
-        },
-        {
-          "title": "Effects of Milk or Yogurt Supplementation on Bone Health, Body Composition, and Gut Microbiota in Canadian Young Adults: Protocol for a Three-Arm Parallel-Group Randomized Controlled Trial.",
-          "journal": "JMIR research protocols",
-          "date": "2026-11-25",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43096777/",
-          "pmid": "43096777"
-        },
-        {
-          "title": "Functional heterogeneity of adipose-derived extracellular vesicles in obesity and related metabolic diseases.",
-          "journal": "Adipocyte",
-          "date": "2026-12",
-          "url": "https://pubmed.ncbi.nlm.nih.gov/43096774/",
-          "pmid": "43096774"
-        }
-      ],
-      "unresolved_questions": [
-        "核心信号在独立人群、不同年龄与性别中是否稳定？",
-        "观察到的关联能否通过纵向、扰动或遗传工具支持因果解释？",
-        "该方法相对现有临床指标是否带来可量化的增益？"
-      ],
-      "transfer_questions": [
-        "能否用同一分析框架建立骨—肌联合衰老轨迹，并预测骨折或功能下降？",
-        "能否在DXA/CT、临床表型与组织组学之间建立可解释的多模态模型？",
-        "哪些细胞、分泌因子或器官网络节点可作为可验证干预靶点？"
-      ],
-      "data_needs": [
-        "human tissue",
-        "animal experiment",
-        "omics"
-      ],
-      "score_components": {
-        "paradigm_novelty": 76,
-        "musculoskeletal_gap": 92,
-        "clinical_significance": 75,
-        "data_feasibility": 75,
-        "mechanistic_depth": 44,
-        "competition_urgency": 100
-      },
-      "score_reasons": {
-        "paradigm_novelty": "识别到 2 个范式信号：longitudinal, clock。",
-        "musculoskeletal_gap": "骨/肌直接命中较少，迁移空间较大。",
-        "clinical_significance": "临床相关线索 4 个。",
-        "data_feasibility": "可获得数据/技术线索 3 个。",
-        "mechanistic_depth": "机制或因果线索 1 个。",
         "competition_urgency": "当前二次检索返回 5 条潜在竞争记录。"
       }
     }
